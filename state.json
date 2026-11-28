@@ -1,34 +1,33 @@
 {
-  "round_counter": 9,
+  "round_counter": 10,
   "round": {
-    "n": 9,
-    "theme": "general",
+    "n": 10,
+    "theme": "animacion",
     "movie": {
-      "tmdb_id": 14160,
-      "title": "Up",
-      "original_title": "Up",
-      "title_en": "Up",
-      "year": 2009,
-      "overview": "Tras atar miles de globos a su casa, Carl Fredricksen, un vendedor de globos jubilado, se embarca en el mundo de los sueños de la infancia. Pero sin que Carl lo sepa, Russell, un explorador de 8 años, se encuentra en el lugar equivocado en el momento equivocado: el porche delantero de la casa. El dúo más improbable conoce a fantásticos amigos como Dug, un perro con un collar especial que le permite hablar, y Kevin, un pájaro de cuatro metros de altura que no vuela. Atrapados en la selva, Carl se da cuenta de que a veces las mayores aventuras de la vida son las que menos esperabas.",
-      "tagline": "Una aventura de altura.",
-      "runtime": 96,
-      "vote_average": 7.96,
+      "tmdb_id": 863,
+      "title": "Toy Story 2: Los juguetes vuelven a la carga",
+      "original_title": "Toy Story 2",
+      "title_en": "Toy Story 2",
+      "year": 1999,
+      "overview": "Cuando Andy se va de campamento dejando solos a los juguetes, Al McWhiggin, un compulsivo coleccionista de juguetes valiosos, secuestra a Woody. Buzz Lightyear y el resto de los juguetes de Andy deberán actuar con rapidez para rescatarlo, poniéndose al frente de una operación de rescate durante la cual se enfrentarán a múltiples peligros y divertidas situaciones.",
+      "tagline": "Los juguetes vuelven a la carga",
+      "runtime": 93,
+      "vote_average": 7.624,
       "genres": [
         "Animación",
         "Comedia",
-        "Familia",
-        "Aventura"
+        "Familia"
       ],
       "directors": [
-        "Pete Docter"
+        "John Lasseter"
       ],
       "cast": [
-        "Ed Asner",
-        "Christopher Plummer",
-        "Jordan Nagai",
-        "Bob Peterson",
-        "Delroy Lindo",
-        "Jerome Ranft"
+        "Tom Hanks",
+        "Tim Allen",
+        "Joan Cusack",
+        "Kelsey Grammer",
+        "Don Rickles",
+        "Jim Varney"
       ],
       "countries": [
         "EE. UU."
@@ -37,10 +36,11 @@
       "companies": [
         "Pixar"
       ],
-      "poster_path": "/1N0LtzUueXrlnpL466jQBJ6iAuj.jpg"
+      "poster_path": "/8OTDKkJv2jXg5ZHKazFxBAttKkR.jpg"
     },
     "aliases": [
-      "Up"
+      "Toy Story 2",
+      "Toy Story 2: Los juguetes vuelven a la carga"
     ],
     "hints": [
       {
@@ -51,64 +51,41 @@
       {
         "icon": "📅",
         "label": "Época y país",
-        "value": "década de 2000 · EE. UU."
+        "value": "años 90 · EE. UU."
       },
       {
         "icon": "🎬",
         "label": "Dirección",
-        "value": "Pete Docter"
+        "value": "John Lasseter"
       },
       {
         "icon": "👥",
         "label": "Reparto",
-        "value": "Ed Asner y Christopher Plummer"
+        "value": "Tom Hanks y Tim Allen"
       },
       {
         "icon": "💬",
         "label": "Eslogan",
-        "value": "«Una aventura de altura.»"
+        "value": "«Los juguetes vuelven a la carga»"
       },
       {
         "icon": "📝",
         "label": "Sinopsis",
-        "value": "Tras atar miles de globos a su casa, Carl Fredricksen, un vendedor de globos jubilado, se embarca en el mundo de los sueños de la infancia. Pero sin que Carl lo sepa, Russell, un explorador de 8 años, se encuentra en el lugar equivocado en el momento equivocado: el porche delantero de la casa. El dúo más improbable conoce a fantásticos amigos como Dug, un perro con un collar especial que le permite hablar, y Kevin, un pájaro de cuatro metros de altura que no vuela. Atrapados en la selva, Carl se da cuenta de que a veces las mayores aventuras de la vida son las que menos esperabas."
+        "value": "Cuando Andy se va de campamento dejando solos a los juguetes, Al McWhiggin, un compulsivo coleccionista de juguetes valiosos, secuestra a Woody. Buzz Lightyear y el resto de los juguetes de Andy deberán actuar con rapidez para rescatarlo, poniéndose al frente de una operación de rescate durante la cual se enfrentarán a múltiples peligros y divertidas situaciones."
       }
     ],
-    "hint_day": 3,
+    "hint_day": 1,
     "hint_times": [
-      "2026-11-25T19:33:46.893017+01:00",
-      "2026-11-26T19:17:50.167961+01:00",
-      "2026-11-27T18:59:17.264614+01:00"
+      "2026-11-28T17:44:37.928154+01:00"
     ],
     "toot_ids": [
-      "117678514351465918",
-      "117684113950445510",
-      "117689703312167810",
-      "117691520736545573"
+      "117695072096184848"
     ],
-    "status": "finished",
-    "winners": [
-      {
-        "acct": "osunac",
-        "day": 3,
-        "points": 7,
-        "streak": 9,
-        "streak_bonus": 2,
-        "theme_bonus": 0
-      }
-    ],
-    "attempts": {
-      "osunac": {
-        "1": 3,
-        "3": 1
-      },
-      "Aliciayaestaaqui@mastodon.social": {
-        "1": 2,
-        "2": 1
-      }
-    }
+    "status": "active",
+    "winners": [],
+    "attempts": {}
   },
-  "last_daily": "2026-11-27",
+  "last_daily": "2026-11-28",
   "last_notification_id": 7474971,
   "used_tmdb_ids": [
     1339713,
@@ -119,7 +96,8 @@
     466272,
     5925,
     131631,
-    14160
+    14160,
+    863
   ],
   "scores": {
     "weekly": {
