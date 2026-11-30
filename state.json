@@ -74,20 +74,22 @@
         "value": "Cuando Andy se va de campamento dejando solos a los juguetes, Al McWhiggin, un compulsivo coleccionista de juguetes valiosos, secuestra a Woody. Buzz Lightyear y el resto de los juguetes de Andy deberán actuar con rapidez para rescatarlo, poniéndose al frente de una operación de rescate durante la cual se enfrentarán a múltiples peligros y divertidas situaciones."
       }
     ],
-    "hint_day": 2,
+    "hint_day": 3,
     "hint_times": [
       "2026-11-28T17:44:37.928154+01:00",
-      "2026-11-29T17:51:20.293532+01:00"
+      "2026-11-29T17:51:20.293532+01:00",
+      "2026-11-30T22:02:15.274559+01:00"
     ],
     "toot_ids": [
       "117695072096184848",
-      "117700760744365831"
+      "117700760744365831",
+      "117707409709665891"
     ],
     "status": "active",
     "winners": [],
     "attempts": {}
   },
-  "last_daily": "2026-11-29",
+  "last_daily": "2026-11-30",
   "last_notification_id": 7481757,
   "used_tmdb_ids": [
     1339713,
