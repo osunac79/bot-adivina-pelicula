@@ -85,18 +85,29 @@
       "117695072096184848",
       "117700760744365831",
       "117707409709665891",
-      "117715092243816594"
+      "117715092243816594",
+      "117717995822735471"
     ],
-    "status": "active",
-    "winners": [],
+    "status": "finished",
+    "winners": [
+      {
+        "acct": "osunac",
+        "day": 4,
+        "points": 6,
+        "streak": 10,
+        "streak_bonus": 2,
+        "theme_bonus": 0
+      }
+    ],
     "attempts": {
       "osunac": {
-        "3": 1
+        "3": 1,
+        "4": 1
       }
     }
   },
   "last_daily": "2026-12-02",
-  "last_notification_id": 7493269,
+  "last_notification_id": 7501222,
   "used_tmdb_ids": [
     1339713,
     1724,
@@ -110,27 +121,39 @@
     863
   ],
   "scores": {
-    "weekly": {},
+    "weekly": {
+      "osunac": 6
+    },
     "monthly": {
       "2026-11": {
         "osunac": 59
+      },
+      "2026-12": {
+        "osunac": 6
       }
     },
     "alltime": {
-      "osunac": 59
+      "osunac": 65
     }
   },
   "streaks": {
     "osunac": {
-      "current": 9,
-      "best": 9,
-      "last_round": 9
+      "current": 10,
+      "best": 10,
+      "last_round": 10
     }
   },
   "solved_counts": {
-    "osunac": 9
+    "osunac": 10
   },
-  "week_rounds": [],
+  "week_rounds": [
+    {
+      "n": 10,
+      "title": "Toy Story 2: Los juguetes vuelven a la carga",
+      "solved": true,
+      "day": 4
+    }
+  ],
   "history": [
     {
       "week_end": "2026-11-01",
