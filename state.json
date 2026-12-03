@@ -1,33 +1,34 @@
 {
-  "round_counter": 10,
+  "round_counter": 11,
   "round": {
-    "n": 10,
-    "theme": "animacion",
+    "n": 11,
+    "theme": "general",
     "movie": {
-      "tmdb_id": 863,
-      "title": "Toy Story 2: Los juguetes vuelven a la carga",
-      "original_title": "Toy Story 2",
-      "title_en": "Toy Story 2",
-      "year": 1999,
-      "overview": "Cuando Andy se va de campamento dejando solos a los juguetes, Al McWhiggin, un compulsivo coleccionista de juguetes valiosos, secuestra a Woody. Buzz Lightyear y el resto de los juguetes de Andy deberán actuar con rapidez para rescatarlo, poniéndose al frente de una operación de rescate durante la cual se enfrentarán a múltiples peligros y divertidas situaciones.",
-      "tagline": "Los juguetes vuelven a la carga",
-      "runtime": 93,
-      "vote_average": 7.624,
+      "tmdb_id": 585,
+      "title": "Monstruos, S.A.",
+      "original_title": "Monsters, Inc.",
+      "title_en": "Monsters, Inc.",
+      "year": 2001,
+      "overview": "Monsters Inc. es la mayor empresa de miedo del mundo, y James P. Sullivan es uno de sus mejores empleados. Asustar a los niños no es un trabajo fácil, ya que todos creen que los niños son tóxicos y no pueden tener contacto con ellos. Pero un día una niña se cuela sin querer en la empresa, provocando el caos.",
+      "tagline": "Asustamos porque nos preocupamos.",
+      "runtime": 88,
+      "vote_average": 7.86,
       "genres": [
         "Animación",
         "Comedia",
-        "Familia"
+        "Familia",
+        "Fantasía"
       ],
       "directors": [
-        "John Lasseter"
+        "Pete Docter"
       ],
       "cast": [
-        "Tom Hanks",
-        "Tim Allen",
-        "Joan Cusack",
-        "Kelsey Grammer",
-        "Don Rickles",
-        "Jim Varney"
+        "John Goodman",
+        "Billy Crystal",
+        "Mary Gibbs",
+        "Steve Buscemi",
+        "James Coburn",
+        "Jennifer Tilly"
       ],
       "countries": [
         "EE. UU."
@@ -36,11 +37,11 @@
       "companies": [
         "Pixar"
       ],
-      "poster_path": "/8OTDKkJv2jXg5ZHKazFxBAttKkR.jpg"
+      "poster_path": "/g3SgHEb5ej2MioGfYLrZVshF909.jpg"
     },
     "aliases": [
-      "Toy Story 2",
-      "Toy Story 2: Los juguetes vuelven a la carga"
+      "Monsters, Inc.",
+      "Monstruos, S.A."
     ],
     "hints": [
       {
@@ -51,62 +52,41 @@
       {
         "icon": "📅",
         "label": "Época y país",
-        "value": "años 90 · EE. UU."
+        "value": "década de 2000 · EE. UU."
       },
       {
         "icon": "🎬",
         "label": "Dirección",
-        "value": "John Lasseter"
+        "value": "Pete Docter"
       },
       {
         "icon": "👥",
         "label": "Reparto",
-        "value": "Tom Hanks y Tim Allen"
+        "value": "John Goodman y Billy Crystal"
       },
       {
         "icon": "💬",
         "label": "Eslogan",
-        "value": "«Los juguetes vuelven a la carga»"
+        "value": "«Asustamos porque nos preocupamos.»"
       },
       {
         "icon": "📝",
         "label": "Sinopsis",
-        "value": "Cuando Andy se va de campamento dejando solos a los juguetes, Al McWhiggin, un compulsivo coleccionista de juguetes valiosos, secuestra a Woody. Buzz Lightyear y el resto de los juguetes de Andy deberán actuar con rapidez para rescatarlo, poniéndose al frente de una operación de rescate durante la cual se enfrentarán a múltiples peligros y divertidas situaciones."
+        "value": "Monsters Inc. es la mayor empresa de miedo del mundo, y James P. Sullivan es uno de sus mejores empleados. Asustar a los niños no es un trabajo fácil, ya que todos creen que los niños son tóxicos y no pueden tener contacto con ellos. Pero un día una niña se cuela sin querer en la empresa, provocando el caos."
       }
     ],
-    "hint_day": 4,
+    "hint_day": 1,
     "hint_times": [
-      "2026-11-28T17:44:37.928154+01:00",
-      "2026-11-29T17:51:20.293532+01:00",
-      "2026-11-30T22:02:15.274559+01:00",
-      "2026-12-02T06:36:01.591509+01:00"
+      "2026-12-03T11:02:37.562679+01:00"
     ],
     "toot_ids": [
-      "117695072096184848",
-      "117700760744365831",
-      "117707409709665891",
-      "117715092243816594",
-      "117717995822735471"
+      "117721802888514308"
     ],
-    "status": "finished",
-    "winners": [
-      {
-        "acct": "osunac",
-        "day": 4,
-        "points": 6,
-        "streak": 10,
-        "streak_bonus": 2,
-        "theme_bonus": 0
-      }
-    ],
-    "attempts": {
-      "osunac": {
-        "3": 1,
-        "4": 1
-      }
-    }
+    "status": "active",
+    "winners": [],
+    "attempts": {}
   },
-  "last_daily": "2026-12-02",
+  "last_daily": "2026-12-03",
   "last_notification_id": 7501222,
   "used_tmdb_ids": [
     1339713,
@@ -118,7 +98,8 @@
     5925,
     131631,
     14160,
-    863
+    863,
+    585
   ],
   "scores": {
     "weekly": {
