@@ -75,18 +75,20 @@
         "value": "Monsters Inc. es la mayor empresa de miedo del mundo, y James P. Sullivan es uno de sus mejores empleados. Asustar a los niños no es un trabajo fácil, ya que todos creen que los niños son tóxicos y no pueden tener contacto con ellos. Pero un día una niña se cuela sin querer en la empresa, provocando el caos."
       }
     ],
-    "hint_day": 1,
+    "hint_day": 2,
     "hint_times": [
-      "2026-12-03T11:02:37.562679+01:00"
+      "2026-12-03T11:02:37.562679+01:00",
+      "2026-12-04T17:46:32.556351+01:00"
     ],
     "toot_ids": [
-      "117721802888514308"
+      "117721802888514308",
+      "117729053447463760"
     ],
     "status": "active",
     "winners": [],
     "attempts": {}
   },
-  "last_daily": "2026-12-03",
+  "last_daily": "2026-12-04",
   "last_notification_id": 7511862,
   "used_tmdb_ids": [
     1339713,
