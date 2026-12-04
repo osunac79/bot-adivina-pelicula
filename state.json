@@ -82,14 +82,28 @@
     ],
     "toot_ids": [
       "117721802888514308",
-      "117729053447463760"
+      "117729053447463760",
+      "117729569374377873"
     ],
-    "status": "active",
-    "winners": [],
-    "attempts": {}
+    "status": "finished",
+    "winners": [
+      {
+        "acct": "claraalbor",
+        "day": 2,
+        "points": 6,
+        "streak": 1,
+        "streak_bonus": 0,
+        "theme_bonus": 0
+      }
+    ],
+    "attempts": {
+      "claraalbor": {
+        "2": 1
+      }
+    }
   },
   "last_daily": "2026-12-04",
-  "last_notification_id": 7511862,
+  "last_notification_id": 7516445,
   "used_tmdb_ids": [
     1339713,
     1724,
@@ -105,18 +119,21 @@
   ],
   "scores": {
     "weekly": {
-      "osunac": 6
+      "osunac": 6,
+      "claraalbor": 6
     },
     "monthly": {
       "2026-11": {
         "osunac": 59
       },
       "2026-12": {
-        "osunac": 6
+        "osunac": 6,
+        "claraalbor": 6
       }
     },
     "alltime": {
-      "osunac": 65
+      "osunac": 65,
+      "claraalbor": 6
     }
   },
   "streaks": {
@@ -124,10 +141,16 @@
       "current": 10,
       "best": 10,
       "last_round": 10
+    },
+    "claraalbor": {
+      "current": 1,
+      "best": 1,
+      "last_round": 11
     }
   },
   "solved_counts": {
-    "osunac": 10
+    "osunac": 10,
+    "claraalbor": 1
   },
   "week_rounds": [
     {
@@ -135,6 +158,12 @@
       "title": "Toy Story 2: Los juguetes vuelven a la carga",
       "solved": true,
       "day": 4
+    },
+    {
+      "n": 11,
+      "title": "Monstruos, S.A.",
+      "solved": true,
+      "day": 2
     }
   ],
   "history": [
