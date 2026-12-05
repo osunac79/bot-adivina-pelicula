@@ -1,108 +1,94 @@
 {
-  "round_counter": 11,
+  "round_counter": 12,
   "round": {
-    "n": 11,
+    "n": 12,
     "theme": "general",
     "movie": {
-      "tmdb_id": 585,
-      "title": "Monstruos, S.A.",
-      "original_title": "Monsters, Inc.",
-      "title_en": "Monsters, Inc.",
-      "year": 2001,
-      "overview": "Monsters Inc. es la mayor empresa de miedo del mundo, y James P. Sullivan es uno de sus mejores empleados. Asustar a los niños no es un trabajo fácil, ya que todos creen que los niños son tóxicos y no pueden tener contacto con ellos. Pero un día una niña se cuela sin querer en la empresa, provocando el caos.",
-      "tagline": "Asustamos porque nos preocupamos.",
-      "runtime": 88,
-      "vote_average": 7.86,
+      "tmdb_id": 78,
+      "title": "Blade Runner",
+      "original_title": "Blade Runner",
+      "title_en": "Blade Runner",
+      "year": 1982,
+      "overview": "A principios del siglo XXI, la Tyrell Corporation desarrolló un nuevo tipo de robot llamado Nexus, un ser virtualmente idéntico al hombre y conocido como Replicante.  Los Replicantes Nexus-6 eran superiores en fuerza y agilidad, y al menos iguales en inteligencia, a los ingenieros de genética que los crearon.  En el espacio exterior, los Replicantes fueron usados como trabajadores esclavos en la arriesgada exploración y colonización de otros planetas.  Después de la sangrienta rebelión de un equipo de combate de Nexus-6 en una colonia sideral, los Replicantes fueron declarados proscritos en la Tierra bajo pena de muerte.  Brigadas de policías especiales, con el nombre de Unidades de Blade Runners, tenían órdenes de tirar a matar al ver a cualquier Replicante invasor.  A esto no se le llamó ejecución, se le llamó retiro.",
+      "tagline": "El hombre ha hecho su elección, ahora es su problema.",
+      "runtime": 117,
+      "vote_average": 7.936,
       "genres": [
-        "Animación",
-        "Comedia",
-        "Familia",
-        "Fantasía"
+        "Ciencia ficción",
+        "Drama",
+        "Suspense"
       ],
       "directors": [
-        "Pete Docter"
+        "Ridley Scott"
       ],
       "cast": [
-        "John Goodman",
-        "Billy Crystal",
-        "Mary Gibbs",
-        "Steve Buscemi",
-        "James Coburn",
-        "Jennifer Tilly"
+        "Harrison Ford",
+        "Rutger Hauer",
+        "Sean Young",
+        "Edward James Olmos",
+        "M. Emmet Walsh",
+        "Daryl Hannah"
       ],
       "countries": [
-        "EE. UU."
+        "EE. UU.",
+        "Hong Kong",
+        "Reino Unido"
       ],
       "language": "inglés",
       "companies": [
-        "Pixar"
+        "Shaw Brothers",
+        "The Ladd Company",
+        "Warner Bros. Pictures"
       ],
-      "poster_path": "/g3SgHEb5ej2MioGfYLrZVshF909.jpg"
+      "poster_path": "/pBA2J6iQMiP5Zd4ewMKdOWfq1HV.jpg"
     },
     "aliases": [
-      "Monsters, Inc.",
-      "Monstruos, S.A."
+      "Blade Runner"
     ],
     "hints": [
       {
         "icon": "🎭",
         "label": "Género",
-        "value": "Animación, Comedia, Familia"
+        "value": "Ciencia ficción, Drama, Suspense"
       },
       {
         "icon": "📅",
         "label": "Época y país",
-        "value": "década de 2000 · EE. UU."
+        "value": "años 80 · EE. UU."
       },
       {
         "icon": "🎬",
         "label": "Dirección",
-        "value": "Pete Docter"
+        "value": "Ridley Scott"
       },
       {
         "icon": "👥",
         "label": "Reparto",
-        "value": "John Goodman y Billy Crystal"
+        "value": "Harrison Ford y Rutger Hauer"
       },
       {
         "icon": "💬",
         "label": "Eslogan",
-        "value": "«Asustamos porque nos preocupamos.»"
+        "value": "«El hombre ha hecho su elección, ahora es su problema.»"
       },
       {
         "icon": "📝",
         "label": "Sinopsis",
-        "value": "Monsters Inc. es la mayor empresa de miedo del mundo, y James P. Sullivan es uno de sus mejores empleados. Asustar a los niños no es un trabajo fácil, ya que todos creen que los niños son tóxicos y no pueden tener contacto con ellos. Pero un día una niña se cuela sin querer en la empresa, provocando el caos."
+        "value": "A principios del siglo XXI, la Tyrell Corporation desarrolló un nuevo tipo de robot llamado Nexus, un ser virtualmente idéntico al hombre y conocido como Replicante.  Los Replicantes Nexus-6 eran superiores en fuerza y agilidad, y al menos iguales en inteligencia, a los ingenieros de genética que los crearon.  En el espacio exterior, los Replicantes fueron usados como trabajadores esclavos en la arriesgada exploración y colonización de otros planetas.  Después de la sangrienta rebelión de un equipo de combate de Nexus-6 en una colonia sideral, los Replicantes fueron declarados proscritos en la Tierra bajo pena de muerte.  Brigadas de policías especiales, con el nombre de Unidades de ▮▮▮s, tenían órdenes de tirar a matar al ver a cualquier Replicante invasor.  A esto no se le llamó ejecución, se le llamó retiro."
       }
     ],
-    "hint_day": 2,
+    "hint_day": 1,
     "hint_times": [
-      "2026-12-03T11:02:37.562679+01:00",
-      "2026-12-04T17:46:32.556351+01:00"
+      "2026-12-05T17:56:24.805377+01:00"
     ],
     "toot_ids": [
-      "117721802888514308",
-      "117729053447463760",
-      "117729569374377873"
+      "117734754573574841"
     ],
-    "status": "finished",
-    "winners": [
-      {
-        "acct": "claraalbor",
-        "day": 2,
-        "points": 6,
-        "streak": 1,
-        "streak_bonus": 0,
-        "theme_bonus": 0
-      }
-    ],
-    "attempts": {
-      "claraalbor": {
-        "2": 1
-      }
-    }
+    "status": "active",
+    "winners": [],
+    "attempts": {}
   },
-  "last_daily": "2026-12-04",
+  "last_daily": "2026-12-05",
   "last_notification_id": 7517872,
   "used_tmdb_ids": [
     1339713,
@@ -115,7 +101,8 @@
     131631,
     14160,
     863,
-    585
+    585,
+    78
   ],
   "scores": {
     "weekly": {
