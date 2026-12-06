@@ -77,18 +77,20 @@
         "value": "A principios del siglo XXI, la Tyrell Corporation desarrolló un nuevo tipo de robot llamado Nexus, un ser virtualmente idéntico al hombre y conocido como Replicante.  Los Replicantes Nexus-6 eran superiores en fuerza y agilidad, y al menos iguales en inteligencia, a los ingenieros de genética que los crearon.  En el espacio exterior, los Replicantes fueron usados como trabajadores esclavos en la arriesgada exploración y colonización de otros planetas.  Después de la sangrienta rebelión de un equipo de combate de Nexus-6 en una colonia sideral, los Replicantes fueron declarados proscritos en la Tierra bajo pena de muerte.  Brigadas de policías especiales, con el nombre de Unidades de ▮▮▮s, tenían órdenes de tirar a matar al ver a cualquier Replicante invasor.  A esto no se le llamó ejecución, se le llamó retiro."
       }
     ],
-    "hint_day": 1,
+    "hint_day": 2,
     "hint_times": [
-      "2026-12-05T17:56:24.805377+01:00"
+      "2026-12-05T17:56:24.805377+01:00",
+      "2026-12-06T17:55:16.761326+01:00"
     ],
     "toot_ids": [
-      "117734754573574841"
+      "117734754573574841",
+      "117740412419816606"
     ],
     "status": "active",
     "winners": [],
     "attempts": {}
   },
-  "last_daily": "2026-12-05",
+  "last_daily": "2026-12-06",
   "last_notification_id": 7521233,
   "used_tmdb_ids": [
     1339713,
