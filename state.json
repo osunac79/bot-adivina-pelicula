@@ -84,14 +84,28 @@
     ],
     "toot_ids": [
       "117734754573574841",
-      "117740412419816606"
+      "117740412419816606",
+      "117740532429639847"
     ],
-    "status": "active",
-    "winners": [],
-    "attempts": {}
+    "status": "finished",
+    "winners": [
+      {
+        "acct": "osunac",
+        "day": 2,
+        "points": 6,
+        "streak": 1,
+        "streak_bonus": 0,
+        "theme_bonus": 0
+      }
+    ],
+    "attempts": {
+      "osunac": {
+        "2": 1
+      }
+    }
   },
   "last_daily": "2026-12-06",
-  "last_notification_id": 7521233,
+  "last_notification_id": 7524885,
   "used_tmdb_ids": [
     1339713,
     1724,
@@ -108,7 +122,7 @@
   ],
   "scores": {
     "weekly": {
-      "osunac": 6,
+      "osunac": 12,
       "claraalbor": 6
     },
     "monthly": {
@@ -116,20 +130,20 @@
         "osunac": 59
       },
       "2026-12": {
-        "osunac": 6,
+        "osunac": 12,
         "claraalbor": 6
       }
     },
     "alltime": {
-      "osunac": 65,
+      "osunac": 71,
       "claraalbor": 6
     }
   },
   "streaks": {
     "osunac": {
-      "current": 10,
+      "current": 1,
       "best": 10,
-      "last_round": 10
+      "last_round": 12
     },
     "claraalbor": {
       "current": 1,
@@ -138,7 +152,7 @@
     }
   },
   "solved_counts": {
-    "osunac": 10,
+    "osunac": 11,
     "claraalbor": 1
   },
   "week_rounds": [
@@ -151,6 +165,12 @@
     {
       "n": 11,
       "title": "Monstruos, S.A.",
+      "solved": true,
+      "day": 2
+    },
+    {
+      "n": 12,
+      "title": "Blade Runner",
       "solved": true,
       "day": 2
     }
