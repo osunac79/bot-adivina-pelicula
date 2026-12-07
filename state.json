@@ -1,110 +1,94 @@
 {
-  "round_counter": 12,
+  "round_counter": 13,
   "round": {
-    "n": 12,
-    "theme": "general",
+    "n": 13,
+    "theme": "clasicos",
     "movie": {
-      "tmdb_id": 78,
-      "title": "Blade Runner",
-      "original_title": "Blade Runner",
-      "title_en": "Blade Runner",
-      "year": 1982,
-      "overview": "A principios del siglo XXI, la Tyrell Corporation desarrolló un nuevo tipo de robot llamado Nexus, un ser virtualmente idéntico al hombre y conocido como Replicante.  Los Replicantes Nexus-6 eran superiores en fuerza y agilidad, y al menos iguales en inteligencia, a los ingenieros de genética que los crearon.  En el espacio exterior, los Replicantes fueron usados como trabajadores esclavos en la arriesgada exploración y colonización de otros planetas.  Después de la sangrienta rebelión de un equipo de combate de Nexus-6 en una colonia sideral, los Replicantes fueron declarados proscritos en la Tierra bajo pena de muerte.  Brigadas de policías especiales, con el nombre de Unidades de Blade Runners, tenían órdenes de tirar a matar al ver a cualquier Replicante invasor.  A esto no se le llamó ejecución, se le llamó retiro.",
-      "tagline": "El hombre ha hecho su elección, ahora es su problema.",
-      "runtime": 117,
-      "vote_average": 7.936,
+      "tmdb_id": 682,
+      "title": "El hombre de la pistola de oro",
+      "original_title": "The Man with the Golden Gun",
+      "title_en": "The Man with the Golden Gun",
+      "year": 1974,
+      "overview": "El superagente británico 007 habrá de vérselas ahora con el más peligroso asesino a sueldo del momento: un hombre llamado Scaramanga, más conocido como el hombre de la pistola de oro, que tratará de deshacerse de Bond con los más sofisticados recursos.",
+      "tagline": "El hombre de la pistola de oro está listo para asesinar a James Bond.",
+      "runtime": 129,
+      "vote_average": 6.465,
       "genres": [
-        "Ciencia ficción",
-        "Drama",
+        "Aventura",
+        "Acción",
         "Suspense"
       ],
       "directors": [
-        "Ridley Scott"
+        "Guy Hamilton"
       ],
       "cast": [
-        "Harrison Ford",
-        "Rutger Hauer",
-        "Sean Young",
-        "Edward James Olmos",
-        "M. Emmet Walsh",
-        "Daryl Hannah"
+        "Roger Moore",
+        "Christopher Lee",
+        "Britt Ekland",
+        "Maud Adams",
+        "Hervé Villechaize",
+        "Clifton James"
       ],
       "countries": [
+        "Reino Unido",
         "EE. UU.",
-        "Hong Kong",
-        "Reino Unido"
+        "Tailandia"
       ],
       "language": "inglés",
       "companies": [
-        "Shaw Brothers",
-        "The Ladd Company",
-        "Warner Bros. Pictures"
+        "EON Productions",
+        "United Artists"
       ],
-      "poster_path": "/pBA2J6iQMiP5Zd4ewMKdOWfq1HV.jpg"
+      "poster_path": "/8EIjhHuUK3CdyGyLRMWXCYBtxUZ.jpg"
     },
     "aliases": [
-      "Blade Runner"
+      "El hombre de la pistola de oro",
+      "The Man with the Golden Gun"
     ],
     "hints": [
       {
         "icon": "🎭",
         "label": "Género",
-        "value": "Ciencia ficción, Drama, Suspense"
+        "value": "Aventura, Acción, Suspense"
       },
       {
         "icon": "📅",
         "label": "Época y país",
-        "value": "años 80 · EE. UU."
+        "value": "años 70 · Reino Unido"
       },
       {
         "icon": "🎬",
         "label": "Dirección",
-        "value": "Ridley Scott"
+        "value": "Guy Hamilton"
       },
       {
         "icon": "👥",
         "label": "Reparto",
-        "value": "Harrison Ford y Rutger Hauer"
+        "value": "Roger Moore y Christopher Lee"
       },
       {
-        "icon": "💬",
-        "label": "Eslogan",
-        "value": "«El hombre ha hecho su elección, ahora es su problema.»"
+        "icon": "⏱️",
+        "label": "Duración",
+        "value": "129 min"
       },
       {
         "icon": "📝",
         "label": "Sinopsis",
-        "value": "A principios del siglo XXI, la Tyrell Corporation desarrolló un nuevo tipo de robot llamado Nexus, un ser virtualmente idéntico al hombre y conocido como Replicante.  Los Replicantes Nexus-6 eran superiores en fuerza y agilidad, y al menos iguales en inteligencia, a los ingenieros de genética que los crearon.  En el espacio exterior, los Replicantes fueron usados como trabajadores esclavos en la arriesgada exploración y colonización de otros planetas.  Después de la sangrienta rebelión de un equipo de combate de Nexus-6 en una colonia sideral, los Replicantes fueron declarados proscritos en la Tierra bajo pena de muerte.  Brigadas de policías especiales, con el nombre de Unidades de ▮▮▮s, tenían órdenes de tirar a matar al ver a cualquier Replicante invasor.  A esto no se le llamó ejecución, se le llamó retiro."
+        "value": "El superagente británico 007 habrá de vérselas ahora con el más peligroso asesino a sueldo del momento: un hombre llamado Scaramanga, más conocido como ▮▮▮, que tratará de deshacerse de Bond con los más sofisticados recursos."
       }
     ],
-    "hint_day": 2,
+    "hint_day": 1,
     "hint_times": [
-      "2026-12-05T17:56:24.805377+01:00",
-      "2026-12-06T17:55:16.761326+01:00"
+      "2026-12-07T22:37:02.012781+01:00"
     ],
     "toot_ids": [
-      "117734754573574841",
-      "117740412419816606",
-      "117740532429639847"
+      "117747182661857217"
     ],
-    "status": "finished",
-    "winners": [
-      {
-        "acct": "osunac",
-        "day": 2,
-        "points": 6,
-        "streak": 1,
-        "streak_bonus": 0,
-        "theme_bonus": 0
-      }
-    ],
-    "attempts": {
-      "osunac": {
-        "2": 1
-      }
-    }
+    "status": "active",
+    "winners": [],
+    "attempts": {}
   },
-  "last_daily": "2026-12-06",
+  "last_daily": "2026-12-07",
   "last_notification_id": 7525019,
   "used_tmdb_ids": [
     1339713,
@@ -118,7 +102,8 @@
     14160,
     863,
     585,
-    78
+    78,
+    682
   ],
   "scores": {
     "weekly": {},
