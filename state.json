@@ -121,10 +121,7 @@
     78
   ],
   "scores": {
-    "weekly": {
-      "osunac": 12,
-      "claraalbor": 6
-    },
+    "weekly": {},
     "monthly": {
       "2026-11": {
         "osunac": 59
@@ -155,26 +152,7 @@
     "osunac": 11,
     "claraalbor": 1
   },
-  "week_rounds": [
-    {
-      "n": 10,
-      "title": "Toy Story 2: Los juguetes vuelven a la carga",
-      "solved": true,
-      "day": 4
-    },
-    {
-      "n": 11,
-      "title": "Monstruos, S.A.",
-      "solved": true,
-      "day": 2
-    },
-    {
-      "n": 12,
-      "title": "Blade Runner",
-      "solved": true,
-      "day": 2
-    }
-  ],
+  "week_rounds": [],
   "history": [
     {
       "week_end": "2026-11-01",
@@ -220,6 +198,20 @@
         ]
       ],
       "rounds": 2
+    },
+    {
+      "week_end": "2026-12-07",
+      "top": [
+        [
+          "osunac",
+          12
+        ],
+        [
+          "claraalbor",
+          6
+        ]
+      ],
+      "rounds": 3
     }
   ],
   "monthly_posted": null
