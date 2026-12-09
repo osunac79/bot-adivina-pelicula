@@ -77,20 +77,22 @@
         "value": "El superagente británico 007 habrá de vérselas ahora con el más peligroso asesino a sueldo del momento: un hombre llamado Scaramanga, más conocido como ▮▮▮, que tratará de deshacerse de Bond con los más sofisticados recursos."
       }
     ],
-    "hint_day": 2,
+    "hint_day": 3,
     "hint_times": [
       "2026-12-07T22:37:02.012781+01:00",
-      "2026-12-08T21:09:54.756067+01:00"
+      "2026-12-08T21:09:54.756067+01:00",
+      "2026-12-10T00:16:33.328089+01:00"
     ],
     "toot_ids": [
       "117747182661857217",
-      "117752502378856922"
+      "117752502378856922",
+      "117758898595990320"
     ],
     "status": "active",
     "winners": [],
     "attempts": {}
   },
-  "last_daily": "2026-12-08",
+  "last_daily": "2026-12-10",
   "last_notification_id": 7531579,
   "used_tmdb_ids": [
     1339713,
