@@ -90,10 +90,14 @@
     ],
     "status": "active",
     "winners": [],
-    "attempts": {}
+    "attempts": {
+      "claraalbor": {
+        "2": 1
+      }
+    }
   },
   "last_daily": "2026-12-10",
-  "last_notification_id": 7531579,
+  "last_notification_id": 7555794,
   "used_tmdb_ids": [
     1339713,
     1724,
