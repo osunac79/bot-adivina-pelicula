@@ -1,113 +1,93 @@
 {
-  "round_counter": 13,
+  "round_counter": 14,
   "round": {
-    "n": 13,
-    "theme": "clasicos",
+    "n": 14,
+    "theme": "general",
     "movie": {
-      "tmdb_id": 682,
-      "title": "El hombre de la pistola de oro",
-      "original_title": "The Man with the Golden Gun",
-      "title_en": "The Man with the Golden Gun",
-      "year": 1974,
-      "overview": "El superagente británico 007 habrá de vérselas ahora con el más peligroso asesino a sueldo del momento: un hombre llamado Scaramanga, más conocido como el hombre de la pistola de oro, que tratará de deshacerse de Bond con los más sofisticados recursos.",
-      "tagline": "El hombre de la pistola de oro está listo para asesinar a James Bond.",
-      "runtime": 129,
-      "vote_average": 6.465,
+      "tmdb_id": 150540,
+      "title": "Del revés (Inside Out)",
+      "original_title": "Inside Out",
+      "title_en": "Inside Out",
+      "year": 2015,
+      "overview": "Riley es una chica que disfruta o padece toda clase de sentimientos. Aunque su vida ha estado marcada por la Alegría, también se ve afectada por otro tipo de emociones. Lo que Riley no entiende muy bien es por qué motivo tiene que existir la Tristeza en su vida. Una serie de acontecimientos hacen que Alegría y Tristeza se mezclen en una peligrosa aventura que dará un vuelco al mundo de Riley.",
+      "tagline": "Conoce a las pequeñas voces que suenan en tu cabeza.",
+      "runtime": 95,
+      "vote_average": 7.906,
       "genres": [
+        "Animación",
+        "Familia",
         "Aventura",
-        "Acción",
-        "Suspense"
+        "Drama",
+        "Comedia"
       ],
       "directors": [
-        "Guy Hamilton"
+        "Pete Docter"
       ],
       "cast": [
-        "Roger Moore",
-        "Christopher Lee",
-        "Britt Ekland",
-        "Maud Adams",
-        "Hervé Villechaize",
-        "Clifton James"
+        "Amy Poehler",
+        "Phyllis Smith",
+        "Richard Kind",
+        "Bill Hader",
+        "Lewis Black",
+        "Mindy Kaling"
       ],
       "countries": [
-        "Reino Unido",
-        "EE. UU.",
-        "Tailandia"
+        "EE. UU."
       ],
       "language": "inglés",
       "companies": [
-        "EON Productions",
-        "United Artists"
+        "Pixar"
       ],
-      "poster_path": "/8EIjhHuUK3CdyGyLRMWXCYBtxUZ.jpg"
+      "poster_path": "/sG3bHZWCMOZwhUq71WbPG9Vrrwc.jpg"
     },
     "aliases": [
-      "El hombre de la pistola de oro",
-      "The Man with the Golden Gun"
+      "Del revés (Inside Out)",
+      "Inside Out"
     ],
     "hints": [
       {
         "icon": "🎭",
         "label": "Género",
-        "value": "Aventura, Acción, Suspense"
+        "value": "Animación, Familia, Aventura"
       },
       {
         "icon": "📅",
         "label": "Época y país",
-        "value": "años 70 · Reino Unido"
+        "value": "década de 2010 · EE. UU."
       },
       {
         "icon": "🎬",
         "label": "Dirección",
-        "value": "Guy Hamilton"
+        "value": "Pete Docter"
       },
       {
         "icon": "👥",
         "label": "Reparto",
-        "value": "Roger Moore y Christopher Lee"
+        "value": "Amy Poehler y Phyllis Smith"
       },
       {
-        "icon": "⏱️",
-        "label": "Duración",
-        "value": "129 min"
+        "icon": "💬",
+        "label": "Eslogan",
+        "value": "«Conoce a las pequeñas voces que suenan en tu cabeza.»"
       },
       {
         "icon": "📝",
         "label": "Sinopsis",
-        "value": "El superagente británico 007 habrá de vérselas ahora con el más peligroso asesino a sueldo del momento: un hombre llamado Scaramanga, más conocido como ▮▮▮, que tratará de deshacerse de Bond con los más sofisticados recursos."
+        "value": "Riley es una chica que disfruta o padece toda clase de sentimientos. Aunque su vida ha estado marcada por la Alegría, también se ve afectada por otro tipo de emociones. Lo que Riley no entiende muy bien es por qué motivo tiene que existir la Tristeza en su vida. Una serie de acontecimientos hacen que Alegría y Tristeza se mezclen en una peligrosa aventura que dará un vuelco al mundo de Riley."
       }
     ],
-    "hint_day": 3,
+    "hint_day": 1,
     "hint_times": [
-      "2026-12-07T22:37:02.012781+01:00",
-      "2026-12-08T21:09:54.756067+01:00",
-      "2026-12-10T00:16:33.328089+01:00"
+      "2026-12-11T02:20:36.811005+01:00"
     ],
     "toot_ids": [
-      "117747182661857217",
-      "117752502378856922",
-      "117758898595990320",
-      "117764364968770056"
+      "117765048738744174"
     ],
-    "status": "finished",
-    "winners": [
-      {
-        "acct": "claraalbor",
-        "day": 3,
-        "points": 5,
-        "streak": 1,
-        "streak_bonus": 0,
-        "theme_bonus": 0
-      }
-    ],
-    "attempts": {
-      "claraalbor": {
-        "2": 1,
-        "3": 1
-      }
-    }
+    "status": "active",
+    "winners": [],
+    "attempts": {}
   },
-  "last_daily": "2026-12-10",
+  "last_daily": "2026-12-11",
   "last_notification_id": 7557659,
   "used_tmdb_ids": [
     1339713,
@@ -122,7 +102,8 @@
     863,
     585,
     78,
-    682
+    682,
+    150540
   ],
   "scores": {
     "weekly": {
