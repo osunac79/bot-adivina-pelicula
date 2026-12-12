@@ -1,109 +1,100 @@
 {
-  "round_counter": 14,
+  "round_counter": 15,
   "round": {
-    "n": 14,
-    "theme": "general",
+    "n": 15,
+    "theme": "espanol",
     "movie": {
-      "tmdb_id": 150540,
-      "title": "Del revés (Inside Out)",
-      "original_title": "Inside Out",
-      "title_en": "Inside Out",
-      "year": 2015,
-      "overview": "Riley es una chica que disfruta o padece toda clase de sentimientos. Aunque su vida ha estado marcada por la Alegría, también se ve afectada por otro tipo de emociones. Lo que Riley no entiende muy bien es por qué motivo tiene que existir la Tristeza en su vida. Una serie de acontecimientos hacen que Alegría y Tristeza se mezclen en una peligrosa aventura que dará un vuelco al mundo de Riley.",
-      "tagline": "Conoce a las pequeñas voces que suenan en tu cabeza.",
-      "runtime": 95,
-      "vote_average": 7.906,
+      "tmdb_id": 72113,
+      "title": "Un dios salvaje",
+      "original_title": "Carnage",
+      "title_en": "Carnage",
+      "year": 2011,
+      "overview": "Adaptación de la obra teatral homónima de la autora francesa Yasmina Reza. Ha sido rodada en Europa, pero la historia se desarrolla en Nueva York. En la obra original, los protagonistas son dos matrimonios que se reúnen, en principio de manera civilizada, para hablar de la reciente pelea que han tenido sus hijos en un parque. Pero el encuentro se complicará hasta límites insospechados.",
+      "tagline": "Una nueva comedia sin modales.",
+      "runtime": 79,
+      "vote_average": 7.16,
       "genres": [
-        "Animación",
-        "Familia",
-        "Aventura",
-        "Drama",
-        "Comedia"
+        "Comedia",
+        "Drama"
       ],
       "directors": [
-        "Pete Docter"
+        "Roman Polanski"
       ],
       "cast": [
-        "Amy Poehler",
-        "Phyllis Smith",
-        "Richard Kind",
-        "Bill Hader",
-        "Lewis Black",
-        "Mindy Kaling"
+        "Jodie Foster",
+        "Kate Winslet",
+        "Christoph Waltz",
+        "John C. Reilly",
+        "Elvis Polanski",
+        "Eliot Berger"
       ],
       "countries": [
+        "Francia",
+        "Alemania",
+        "Polonia",
+        "España",
         "EE. UU."
       ],
       "language": "inglés",
       "companies": [
-        "Pixar"
+        "SBS Productions",
+        "Constantin Film",
+        "Versátil Cinema",
+        "Zanagar Films",
+        "France 2 Cinéma",
+        "SPI Film Studios",
+        "CVT Productions"
       ],
-      "poster_path": "/sG3bHZWCMOZwhUq71WbPG9Vrrwc.jpg"
+      "poster_path": "/mHbO1Q6aphUz3QProHMd143J8eC.jpg"
     },
     "aliases": [
-      "Del revés (Inside Out)",
-      "Inside Out"
+      "Carnage",
+      "Un dios salvaje"
     ],
     "hints": [
       {
         "icon": "🎭",
         "label": "Género",
-        "value": "Animación, Familia, Aventura"
+        "value": "Comedia, Drama"
       },
       {
         "icon": "📅",
         "label": "Época y país",
-        "value": "década de 2010 · EE. UU."
+        "value": "década de 2010 · Francia"
       },
       {
         "icon": "🎬",
         "label": "Dirección",
-        "value": "Pete Docter"
+        "value": "Roman Polanski"
       },
       {
         "icon": "👥",
         "label": "Reparto",
-        "value": "Amy Poehler y Phyllis Smith"
+        "value": "Jodie Foster y Kate Winslet"
       },
       {
         "icon": "💬",
         "label": "Eslogan",
-        "value": "«Conoce a las pequeñas voces que suenan en tu cabeza.»"
+        "value": "«Una nueva comedia sin modales.»"
       },
       {
         "icon": "📝",
         "label": "Sinopsis",
-        "value": "Riley es una chica que disfruta o padece toda clase de sentimientos. Aunque su vida ha estado marcada por la Alegría, también se ve afectada por otro tipo de emociones. Lo que Riley no entiende muy bien es por qué motivo tiene que existir la Tristeza en su vida. Una serie de acontecimientos hacen que Alegría y Tristeza se mezclen en una peligrosa aventura que dará un vuelco al mundo de Riley."
+        "value": "Adaptación de la obra teatral homónima de la autora francesa Yasmina Reza. Ha sido rodada en Europa, pero la historia se desarrolla en Nueva York. En la obra original, los protagonistas son dos matrimonios que se reúnen, en principio de manera civilizada, para hablar de la reciente pelea que han tenido sus hijos en un parque. Pero el encuentro se complicará hasta límites insospechados."
       }
     ],
-    "hint_day": 2,
+    "hint_day": 1,
     "hint_times": [
-      "2026-12-11T02:20:36.811005+01:00",
-      "2026-12-12T02:20:06.455125+01:00"
+      "2026-12-13T00:53:55.506814+01:00"
     ],
     "toot_ids": [
-      "117765048738744174",
-      "117770709037165422",
-      "117775162947685324"
+      "117776032493785380"
     ],
-    "status": "finished",
-    "winners": [
-      {
-        "acct": "claraalbor",
-        "day": 2,
-        "points": 6,
-        "streak": 2,
-        "streak_bonus": 0,
-        "theme_bonus": 0
-      }
-    ],
-    "attempts": {
-      "claraalbor": {
-        "2": 1
-      }
-    }
+    "status": "active",
+    "winners": [],
+    "attempts": {}
   },
-  "last_daily": "2026-12-12",
+  "last_daily": "2026-12-13",
   "last_notification_id": 7572021,
   "used_tmdb_ids": [
     1339713,
@@ -119,7 +110,8 @@
     585,
     78,
     682,
-    150540
+    150540,
+    72113
   ],
   "scores": {
     "weekly": {
