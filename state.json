@@ -76,18 +76,20 @@
         "value": "Riley es una chica que disfruta o padece toda clase de sentimientos. Aunque su vida ha estado marcada por la Alegría, también se ve afectada por otro tipo de emociones. Lo que Riley no entiende muy bien es por qué motivo tiene que existir la Tristeza en su vida. Una serie de acontecimientos hacen que Alegría y Tristeza se mezclen en una peligrosa aventura que dará un vuelco al mundo de Riley."
       }
     ],
-    "hint_day": 1,
+    "hint_day": 2,
     "hint_times": [
-      "2026-12-11T02:20:36.811005+01:00"
+      "2026-12-11T02:20:36.811005+01:00",
+      "2026-12-12T02:20:06.455125+01:00"
     ],
     "toot_ids": [
-      "117765048738744174"
+      "117765048738744174",
+      "117770709037165422"
     ],
     "status": "active",
     "winners": [],
     "attempts": {}
   },
-  "last_daily": "2026-12-11",
+  "last_daily": "2026-12-12",
   "last_notification_id": 7563802,
   "used_tmdb_ids": [
     1339713,
