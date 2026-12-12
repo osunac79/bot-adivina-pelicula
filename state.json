@@ -83,14 +83,28 @@
     ],
     "toot_ids": [
       "117765048738744174",
-      "117770709037165422"
+      "117770709037165422",
+      "117775162947685324"
     ],
-    "status": "active",
-    "winners": [],
-    "attempts": {}
+    "status": "finished",
+    "winners": [
+      {
+        "acct": "claraalbor",
+        "day": 2,
+        "points": 6,
+        "streak": 2,
+        "streak_bonus": 0,
+        "theme_bonus": 0
+      }
+    ],
+    "attempts": {
+      "claraalbor": {
+        "2": 1
+      }
+    }
   },
   "last_daily": "2026-12-12",
-  "last_notification_id": 7566350,
+  "last_notification_id": 7572021,
   "used_tmdb_ids": [
     1339713,
     1724,
@@ -109,7 +123,7 @@
   ],
   "scores": {
     "weekly": {
-      "claraalbor": 5
+      "claraalbor": 11
     },
     "monthly": {
       "2026-11": {
@@ -117,12 +131,12 @@
       },
       "2026-12": {
         "osunac": 12,
-        "claraalbor": 11
+        "claraalbor": 17
       }
     },
     "alltime": {
       "osunac": 71,
-      "claraalbor": 11
+      "claraalbor": 17
     }
   },
   "streaks": {
@@ -132,14 +146,14 @@
       "last_round": 12
     },
     "claraalbor": {
-      "current": 1,
-      "best": 1,
-      "last_round": 13
+      "current": 2,
+      "best": 2,
+      "last_round": 14
     }
   },
   "solved_counts": {
     "osunac": 11,
-    "claraalbor": 2
+    "claraalbor": 3
   },
   "week_rounds": [
     {
@@ -147,6 +161,12 @@
       "title": "El hombre de la pistola de oro",
       "solved": true,
       "day": 3
+    },
+    {
+      "n": 14,
+      "title": "Del revés (Inside Out)",
+      "solved": true,
+      "day": 2
     }
   ],
   "history": [
