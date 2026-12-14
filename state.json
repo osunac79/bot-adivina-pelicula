@@ -116,9 +116,7 @@
     72113
   ],
   "scores": {
-    "weekly": {
-      "claraalbor": 11
-    },
+    "weekly": {},
     "monthly": {
       "2026-11": {
         "osunac": 59
@@ -149,20 +147,7 @@
     "osunac": 11,
     "claraalbor": 3
   },
-  "week_rounds": [
-    {
-      "n": 13,
-      "title": "El hombre de la pistola de oro",
-      "solved": true,
-      "day": 3
-    },
-    {
-      "n": 14,
-      "title": "Del revés (Inside Out)",
-      "solved": true,
-      "day": 2
-    }
-  ],
+  "week_rounds": [],
   "history": [
     {
       "week_end": "2026-11-01",
@@ -222,6 +207,16 @@
         ]
       ],
       "rounds": 3
+    },
+    {
+      "week_end": "2026-12-14",
+      "top": [
+        [
+          "claraalbor",
+          11
+        ]
+      ],
+      "rounds": 2
     }
   ],
   "monthly_posted": null
