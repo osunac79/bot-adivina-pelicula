@@ -92,18 +92,28 @@
     "toot_ids": [
       "117776032493785380",
       "117781633355613690",
-      "117788508416124325"
+      "117788508416124325",
+      "117790150703442113"
     ],
-    "status": "active",
-    "winners": [],
+    "status": "finished",
+    "winners": [
+      {
+        "acct": "claraalbor",
+        "day": 2,
+        "points": 7,
+        "streak": 3,
+        "streak_bonus": 1,
+        "theme_bonus": 0
+      }
+    ],
     "attempts": {
       "claraalbor": {
-        "2": 1
+        "2": 2
       }
     }
   },
   "last_daily": "2026-12-15",
-  "last_notification_id": 7578685,
+  "last_notification_id": 7579551,
   "used_tmdb_ids": [
     1339713,
     1724,
@@ -122,19 +132,21 @@
     72113
   ],
   "scores": {
-    "weekly": {},
+    "weekly": {
+      "claraalbor": 7
+    },
     "monthly": {
       "2026-11": {
         "osunac": 59
       },
       "2026-12": {
         "osunac": 12,
-        "claraalbor": 17
+        "claraalbor": 24
       }
     },
     "alltime": {
       "osunac": 71,
-      "claraalbor": 17
+      "claraalbor": 24
     }
   },
   "streaks": {
@@ -144,16 +156,23 @@
       "last_round": 12
     },
     "claraalbor": {
-      "current": 2,
-      "best": 2,
-      "last_round": 14
+      "current": 3,
+      "best": 3,
+      "last_round": 15
     }
   },
   "solved_counts": {
     "osunac": 11,
-    "claraalbor": 3
+    "claraalbor": 4
   },
-  "week_rounds": [],
+  "week_rounds": [
+    {
+      "n": 15,
+      "title": "Un dios salvaje",
+      "solved": true,
+      "day": 2
+    }
+  ],
   "history": [
     {
       "week_end": "2026-11-01",
