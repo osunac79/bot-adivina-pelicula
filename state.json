@@ -83,14 +83,16 @@
         "value": "Adaptación de la obra teatral homónima de la autora francesa Yasmina Reza. Ha sido rodada en Europa, pero la historia se desarrolla en Nueva York. En la obra original, los protagonistas son dos matrimonios que se reúnen, en principio de manera civilizada, para hablar de la reciente pelea que han tenido sus hijos en un parque. Pero el encuentro se complicará hasta límites insospechados."
       }
     ],
-    "hint_day": 2,
+    "hint_day": 3,
     "hint_times": [
       "2026-12-13T00:53:55.506814+01:00",
-      "2026-12-14T00:38:18.113305+01:00"
+      "2026-12-14T00:38:18.113305+01:00",
+      "2026-12-15T05:46:43.302758+01:00"
     ],
     "toot_ids": [
       "117776032493785380",
-      "117781633355613690"
+      "117781633355613690",
+      "117788508416124325"
     ],
     "status": "active",
     "winners": [],
@@ -100,7 +102,7 @@
       }
     }
   },
-  "last_daily": "2026-12-14",
+  "last_daily": "2026-12-15",
   "last_notification_id": 7578685,
   "used_tmdb_ids": [
     1339713,
