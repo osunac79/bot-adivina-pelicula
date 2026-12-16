@@ -1,118 +1,91 @@
 {
-  "round_counter": 15,
+  "round_counter": 16,
   "round": {
-    "n": 15,
-    "theme": "espanol",
+    "n": 16,
+    "theme": "general",
     "movie": {
-      "tmdb_id": 72113,
-      "title": "Un dios salvaje",
-      "original_title": "Carnage",
-      "title_en": "Carnage",
-      "year": 2011,
-      "overview": "Adaptación de la obra teatral homónima de la autora francesa Yasmina Reza. Ha sido rodada en Europa, pero la historia se desarrolla en Nueva York. En la obra original, los protagonistas son dos matrimonios que se reúnen, en principio de manera civilizada, para hablar de la reciente pelea que han tenido sus hijos en un parque. Pero el encuentro se complicará hasta límites insospechados.",
-      "tagline": "Una nueva comedia sin modales.",
-      "runtime": 79,
-      "vote_average": 7.16,
+      "tmdb_id": 18785,
+      "title": "Resacón en Las Vegas",
+      "original_title": "The Hangover",
+      "title_en": "The Hangover",
+      "year": 2009,
+      "overview": "\"The Hangover\" es la historia de una desmadrada despedida de soltero en la que el futuro novio y sus tres amigos, dos días antes de la boda, se montan la juerga padre en Las Vegas. Doug viaja a la ciudad del juego con sus mejores amigos Phil y Stu, así como su futuro cuñado Alan. La juerga es de campeonato y, como era de esperar, a la mañana siguiente tienen una resaca monumental. El problema es que, siendo incapaces de recordar nada de lo ocurrido durante la noche anterior, se encuentran con que el prometido ha desaparecido, topándose en su lugar con otras dos sorpresas en la suite del hotel: un tigre y un bebé.",
+      "tagline": "Hay gente que no está hecha para Las Vegas",
+      "runtime": 100,
+      "vote_average": 7.34,
       "genres": [
-        "Comedia",
-        "Drama"
+        "Comedia"
       ],
       "directors": [
-        "Roman Polanski"
+        "Todd Phillips"
       ],
       "cast": [
-        "Jodie Foster",
-        "Kate Winslet",
-        "Christoph Waltz",
-        "John C. Reilly",
-        "Elvis Polanski",
-        "Eliot Berger"
+        "Bradley Cooper",
+        "Ed Helms",
+        "Zach Galifianakis",
+        "Justin Bartha",
+        "Heather Graham",
+        "Sasha Barrese"
       ],
       "countries": [
-        "Francia",
-        "Alemania",
-        "Polonia",
-        "España",
         "EE. UU."
       ],
       "language": "inglés",
       "companies": [
-        "SBS Productions",
-        "Constantin Film",
-        "Versátil Cinema",
-        "Zanagar Films",
-        "France 2 Cinéma",
-        "SPI Film Studios",
-        "CVT Productions"
+        "Legendary Pictures",
+        "Green Hat Films",
+        "Warner Bros. Pictures"
       ],
-      "poster_path": "/mHbO1Q6aphUz3QProHMd143J8eC.jpg"
+      "poster_path": "/rqeim09TdaflSvPNVnCTBjUHlKu.jpg"
     },
     "aliases": [
-      "Carnage",
-      "Un dios salvaje"
+      "Resacón en Las Vegas",
+      "The Hangover"
     ],
     "hints": [
       {
         "icon": "🎭",
         "label": "Género",
-        "value": "Comedia, Drama"
+        "value": "Comedia"
       },
       {
         "icon": "📅",
         "label": "Época y país",
-        "value": "década de 2010 · Francia"
+        "value": "década de 2000 · EE. UU."
       },
       {
         "icon": "🎬",
         "label": "Dirección",
-        "value": "Roman Polanski"
+        "value": "Todd Phillips"
       },
       {
         "icon": "👥",
         "label": "Reparto",
-        "value": "Jodie Foster y Kate Winslet"
+        "value": "Bradley Cooper y Ed Helms"
       },
       {
         "icon": "💬",
         "label": "Eslogan",
-        "value": "«Una nueva comedia sin modales.»"
+        "value": "«Hay gente que no está hecha para Las Vegas»"
       },
       {
         "icon": "📝",
         "label": "Sinopsis",
-        "value": "Adaptación de la obra teatral homónima de la autora francesa Yasmina Reza. Ha sido rodada en Europa, pero la historia se desarrolla en Nueva York. En la obra original, los protagonistas son dos matrimonios que se reúnen, en principio de manera civilizada, para hablar de la reciente pelea que han tenido sus hijos en un parque. Pero el encuentro se complicará hasta límites insospechados."
+        "value": "\"▮▮▮\" es la historia de una desmadrada despedida de soltero en la que el futuro novio y sus tres amigos, dos días antes de la boda, se montan la juerga padre en Las Vegas. Doug viaja a la ciudad del juego con sus mejores amigos Phil y Stu, así como su futuro cuñado Alan. La juerga es de campeonato y, como era de esperar, a la mañana siguiente tienen una resaca monumental. El problema es que, siendo incapaces de recordar nada de lo ocurrido durante la noche anterior, se encuentran con que el prometido ha desaparecido, topándose en su lugar con otras dos sorpresas en la suite del hotel: un tigre y un bebé."
       }
     ],
-    "hint_day": 3,
+    "hint_day": 1,
     "hint_times": [
-      "2026-12-13T00:53:55.506814+01:00",
-      "2026-12-14T00:38:18.113305+01:00",
-      "2026-12-15T05:46:43.302758+01:00"
+      "2026-12-16T04:36:16.328740+01:00"
     ],
     "toot_ids": [
-      "117776032493785380",
-      "117781633355613690",
-      "117788508416124325",
-      "117790150703442113"
+      "117793893718019972"
     ],
-    "status": "finished",
-    "winners": [
-      {
-        "acct": "claraalbor",
-        "day": 2,
-        "points": 7,
-        "streak": 3,
-        "streak_bonus": 1,
-        "theme_bonus": 0
-      }
-    ],
-    "attempts": {
-      "claraalbor": {
-        "2": 2
-      }
-    }
+    "status": "active",
+    "winners": [],
+    "attempts": {}
   },
-  "last_daily": "2026-12-15",
+  "last_daily": "2026-12-16",
   "last_notification_id": 7579551,
   "used_tmdb_ids": [
     1339713,
@@ -129,7 +102,8 @@
     78,
     682,
     150540,
-    72113
+    72113,
+    18785
   ],
   "scores": {
     "weekly": {
