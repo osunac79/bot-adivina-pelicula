@@ -74,14 +74,16 @@
         "value": "\"▮▮▮\" es la historia de una desmadrada despedida de soltero en la que el futuro novio y sus tres amigos, dos días antes de la boda, se montan la juerga padre en Las Vegas. Doug viaja a la ciudad del juego con sus mejores amigos Phil y Stu, así como su futuro cuñado Alan. La juerga es de campeonato y, como era de esperar, a la mañana siguiente tienen una resaca monumental. El problema es que, siendo incapaces de recordar nada de lo ocurrido durante la noche anterior, se encuentran con que el prometido ha desaparecido, topándose en su lugar con otras dos sorpresas en la suite del hotel: un tigre y un bebé."
       }
     ],
-    "hint_day": 2,
+    "hint_day": 3,
     "hint_times": [
       "2026-12-16T04:36:16.328740+01:00",
-      "2026-12-17T15:58:09.423814+01:00"
+      "2026-12-17T15:58:09.423814+01:00",
+      "2026-12-18T15:49:47.451955+01:00"
     ],
     "toot_ids": [
       "117793893718019972",
-      "117802237286312223"
+      "117802237286312223",
+      "117807866711193030"
     ],
     "status": "active",
     "winners": [],
@@ -91,7 +93,7 @@
       }
     }
   },
-  "last_daily": "2026-12-17",
+  "last_daily": "2026-12-18",
   "last_notification_id": 7596217,
   "used_tmdb_ids": [
     1339713,
