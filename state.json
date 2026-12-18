@@ -83,18 +83,29 @@
     "toot_ids": [
       "117793893718019972",
       "117802237286312223",
-      "117807866711193030"
+      "117807866711193030",
+      "117808582939042116"
     ],
-    "status": "active",
-    "winners": [],
+    "status": "finished",
+    "winners": [
+      {
+        "acct": "osunac",
+        "day": 3,
+        "points": 5,
+        "streak": 1,
+        "streak_bonus": 0,
+        "theme_bonus": 0
+      }
+    ],
     "attempts": {
       "osunac": {
-        "1": 1
+        "1": 1,
+        "3": 1
       }
     }
   },
   "last_daily": "2026-12-18",
-  "last_notification_id": 7596217,
+  "last_notification_id": 7600567,
   "used_tmdb_ids": [
     1339713,
     1724,
@@ -115,19 +126,20 @@
   ],
   "scores": {
     "weekly": {
-      "claraalbor": 7
+      "claraalbor": 7,
+      "osunac": 5
     },
     "monthly": {
       "2026-11": {
         "osunac": 59
       },
       "2026-12": {
-        "osunac": 12,
+        "osunac": 17,
         "claraalbor": 24
       }
     },
     "alltime": {
-      "osunac": 71,
+      "osunac": 76,
       "claraalbor": 24
     }
   },
@@ -135,7 +147,7 @@
     "osunac": {
       "current": 1,
       "best": 10,
-      "last_round": 12
+      "last_round": 16
     },
     "claraalbor": {
       "current": 3,
@@ -144,7 +156,7 @@
     }
   },
   "solved_counts": {
-    "osunac": 11,
+    "osunac": 12,
     "claraalbor": 4
   },
   "week_rounds": [
@@ -153,6 +165,12 @@
       "title": "Un dios salvaje",
       "solved": true,
       "day": 2
+    },
+    {
+      "n": 16,
+      "title": "Resacón en Las Vegas",
+      "solved": true,
+      "day": 3
     }
   ],
   "history": [
