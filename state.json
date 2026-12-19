@@ -1,46 +1,50 @@
 {
-  "round_counter": 16,
+  "round_counter": 17,
   "round": {
-    "n": 16,
-    "theme": "general",
+    "n": 17,
+    "theme": "navidad",
     "movie": {
-      "tmdb_id": 18785,
-      "title": "Resacón en Las Vegas",
-      "original_title": "The Hangover",
-      "title_en": "The Hangover",
-      "year": 2009,
-      "overview": "\"The Hangover\" es la historia de una desmadrada despedida de soltero en la que el futuro novio y sus tres amigos, dos días antes de la boda, se montan la juerga padre en Las Vegas. Doug viaja a la ciudad del juego con sus mejores amigos Phil y Stu, así como su futuro cuñado Alan. La juerga es de campeonato y, como era de esperar, a la mañana siguiente tienen una resaca monumental. El problema es que, siendo incapaces de recordar nada de lo ocurrido durante la noche anterior, se encuentran con que el prometido ha desaparecido, topándose en su lugar con otras dos sorpresas en la suite del hotel: un tigre y un bebé.",
-      "tagline": "Hay gente que no está hecha para Las Vegas",
-      "runtime": 100,
-      "vote_average": 7.34,
+      "tmdb_id": 431530,
+      "title": "El Gran Desmadre (Malas Madres 2)",
+      "original_title": "A Bad Moms Christmas",
+      "title_en": "A Bad Moms Christmas",
+      "year": 2017,
+      "overview": "Amy, Kiki y Carla, madres poco valoradas y sobrecargadas de tareas, se rebelan contra los desafíos y las expectativas que genera lo que es una especie de Super Bowl para madres: la navidad. Como si crear las perfectas vacaciones para sus familias no fuera suficiente, recibirán la visita de sus respectivas madres.",
+      "tagline": "Un Film de Scott Moore",
+      "runtime": 104,
+      "vote_average": 6.307,
       "genres": [
         "Comedia"
       ],
       "directors": [
-        "Todd Phillips"
+        "Scott Moore",
+        "Jon Lucas"
       ],
       "cast": [
-        "Bradley Cooper",
-        "Ed Helms",
-        "Zach Galifianakis",
-        "Justin Bartha",
-        "Heather Graham",
-        "Sasha Barrese"
+        "Mila Kunis",
+        "Kristen Bell",
+        "Kathryn Hahn",
+        "Christine Baranski",
+        "Susan Sarandon",
+        "Cheryl Hines"
       ],
       "countries": [
-        "EE. UU."
+        "EE. UU.",
+        "China"
       ],
       "language": "inglés",
       "companies": [
-        "Legendary Pictures",
-        "Green Hat Films",
-        "Warner Bros. Pictures"
+        "STXfilms",
+        "Robert Simonds Productions",
+        "Suzanne Todd Productions",
+        "Huayi Brothers Pictures",
+        "Universal Pictures"
       ],
-      "poster_path": "/rqeim09TdaflSvPNVnCTBjUHlKu.jpg"
+      "poster_path": "/cnuqww5UXvvcqGh4NuEWt9g2qJa.jpg"
     },
     "aliases": [
-      "Resacón en Las Vegas",
-      "The Hangover"
+      "A Bad Moms Christmas",
+      "El Gran Desmadre (Malas Madres 2)"
     ],
     "hints": [
       {
@@ -51,60 +55,41 @@
       {
         "icon": "📅",
         "label": "Época y país",
-        "value": "década de 2000 · EE. UU."
+        "value": "década de 2010 · EE. UU."
       },
       {
         "icon": "🎬",
         "label": "Dirección",
-        "value": "Todd Phillips"
+        "value": "Scott Moore y Jon Lucas"
       },
       {
         "icon": "👥",
         "label": "Reparto",
-        "value": "Bradley Cooper y Ed Helms"
+        "value": "Mila Kunis y Kristen Bell"
       },
       {
         "icon": "💬",
         "label": "Eslogan",
-        "value": "«Hay gente que no está hecha para Las Vegas»"
+        "value": "«Un Film de Scott Moore»"
       },
       {
         "icon": "📝",
         "label": "Sinopsis",
-        "value": "\"▮▮▮\" es la historia de una desmadrada despedida de soltero en la que el futuro novio y sus tres amigos, dos días antes de la boda, se montan la juerga padre en Las Vegas. Doug viaja a la ciudad del juego con sus mejores amigos Phil y Stu, así como su futuro cuñado Alan. La juerga es de campeonato y, como era de esperar, a la mañana siguiente tienen una resaca monumental. El problema es que, siendo incapaces de recordar nada de lo ocurrido durante la noche anterior, se encuentran con que el prometido ha desaparecido, topándose en su lugar con otras dos sorpresas en la suite del hotel: un tigre y un bebé."
+        "value": "Amy, Kiki y Carla, madres poco valoradas y sobrecargadas de tareas, se rebelan contra los desafíos y las expectativas que genera lo que es una especie de Super Bowl para madres: la navidad. Como si crear las perfectas vacaciones para sus familias no fuera suficiente, recibirán la visita de sus respectivas madres."
       }
     ],
-    "hint_day": 3,
+    "hint_day": 1,
     "hint_times": [
-      "2026-12-16T04:36:16.328740+01:00",
-      "2026-12-17T15:58:09.423814+01:00",
-      "2026-12-18T15:49:47.451955+01:00"
+      "2026-12-19T14:57:41.433607+01:00"
     ],
     "toot_ids": [
-      "117793893718019972",
-      "117802237286312223",
-      "117807866711193030",
-      "117808582939042116"
+      "117813324166746137"
     ],
-    "status": "finished",
-    "winners": [
-      {
-        "acct": "osunac",
-        "day": 3,
-        "points": 5,
-        "streak": 1,
-        "streak_bonus": 0,
-        "theme_bonus": 0
-      }
-    ],
-    "attempts": {
-      "osunac": {
-        "1": 1,
-        "3": 1
-      }
-    }
+    "status": "active",
+    "winners": [],
+    "attempts": {}
   },
-  "last_daily": "2026-12-18",
+  "last_daily": "2026-12-19",
   "last_notification_id": 7601268,
   "used_tmdb_ids": [
     1339713,
@@ -122,7 +107,8 @@
     682,
     150540,
     72113,
-    18785
+    18785,
+    431530
   ],
   "scores": {
     "weekly": {
