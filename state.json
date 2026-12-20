@@ -113,10 +113,7 @@
     431530
   ],
   "scores": {
-    "weekly": {
-      "claraalbor": 7,
-      "osunac": 5
-    },
+    "weekly": {},
     "monthly": {
       "2026-11": {
         "osunac": 59
@@ -147,20 +144,7 @@
     "osunac": 12,
     "claraalbor": 4
   },
-  "week_rounds": [
-    {
-      "n": 15,
-      "title": "Un dios salvaje",
-      "solved": true,
-      "day": 2
-    },
-    {
-      "n": 16,
-      "title": "Resacón en Las Vegas",
-      "solved": true,
-      "day": 3
-    }
-  ],
+  "week_rounds": [],
   "history": [
     {
       "week_end": "2026-11-01",
@@ -227,6 +211,20 @@
         [
           "claraalbor",
           11
+        ]
+      ],
+      "rounds": 2
+    },
+    {
+      "week_end": "2026-12-20",
+      "top": [
+        [
+          "claraalbor",
+          7
+        ],
+        [
+          "osunac",
+          5
         ]
       ],
       "rounds": 2
