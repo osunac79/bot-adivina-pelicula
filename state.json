@@ -78,20 +78,22 @@
         "value": "Amy, Kiki y Carla, madres poco valoradas y sobrecargadas de tareas, se rebelan contra los desafíos y las expectativas que genera lo que es una especie de Super Bowl para madres: la navidad. Como si crear las perfectas vacaciones para sus familias no fuera suficiente, recibirán la visita de sus respectivas madres."
       }
     ],
-    "hint_day": 2,
+    "hint_day": 3,
     "hint_times": [
       "2026-12-19T14:57:41.433607+01:00",
-      "2026-12-20T15:13:04.529915+01:00"
+      "2026-12-20T15:13:04.529915+01:00",
+      "2026-12-21T18:44:34.391873+01:00"
     ],
     "toot_ids": [
       "117813324166746137",
-      "117819046962248042"
+      "117819046962248042",
+      "117825540900061450"
     ],
     "status": "active",
     "winners": [],
     "attempts": {}
   },
-  "last_daily": "2026-12-20",
+  "last_daily": "2026-12-21",
   "last_notification_id": 7611640,
   "used_tmdb_ids": [
     1339713,
