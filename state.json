@@ -1,115 +1,91 @@
 {
-  "round_counter": 17,
+  "round_counter": 18,
   "round": {
-    "n": 17,
+    "n": 18,
     "theme": "navidad",
     "movie": {
-      "tmdb_id": 431530,
-      "title": "El Gran Desmadre (Malas Madres 2)",
-      "original_title": "A Bad Moms Christmas",
-      "title_en": "A Bad Moms Christmas",
-      "year": 2017,
-      "overview": "Amy, Kiki y Carla, madres poco valoradas y sobrecargadas de tareas, se rebelan contra los desafíos y las expectativas que genera lo que es una especie de Super Bowl para madres: la navidad. Como si crear las perfectas vacaciones para sus familias no fuera suficiente, recibirán la visita de sus respectivas madres.",
-      "tagline": "Un Film de Scott Moore",
-      "runtime": 104,
-      "vote_average": 6.307,
+      "tmdb_id": 10719,
+      "title": "Elf",
+      "original_title": "Elf",
+      "title_en": "Elf",
+      "year": 2003,
+      "overview": "Una Nochebuena, en un orfanato, un bebé gatea dentro del saco de regalos de Santa Claus y acaba en el taller de éste en el Polo Norte. Aunque allí es adoptado y educado como un elfo, al crecer, se hace tres veces más grande que los habitantes de la región. Parece claro que nunca encajará en el mundo de los elfos; lo que necesita es encontrar a su verdadera familia. Con esta intención viaja a Nueva York, donde descubrirá que la vida no consiste sólo en patinar y comer dulces; así que vuelve a sentirse otra vez fuera lugar. Consigue, no obstante, encontrar a su padre, Walter, un editor de libros infantiles adicto al trabajo y al dinero que figura en la lista negra de Santa Claus. Buddy también encuentra a una nueva madre y descubre que su hermanastro de diez años no cree en los elfos ni en Santa Claus ni en las Navidades. En realidad todo el mundo parece haber olvidado el verdadero significado de la Navidad.",
+      "tagline": "Estas vacaciones, descubre tu Elfo interior.",
+      "runtime": 97,
+      "vote_average": 6.691,
       "genres": [
-        "Comedia"
+        "Comedia",
+        "Familia",
+        "Fantasía"
       ],
       "directors": [
-        "Scott Moore",
-        "Jon Lucas"
+        "Jon Favreau"
       ],
       "cast": [
-        "Mila Kunis",
-        "Kristen Bell",
-        "Kathryn Hahn",
-        "Christine Baranski",
-        "Susan Sarandon",
-        "Cheryl Hines"
+        "Will Ferrell",
+        "James Caan",
+        "Bob Newhart",
+        "Ed Asner",
+        "Mary Steenburgen",
+        "Zooey Deschanel"
       ],
       "countries": [
-        "EE. UU.",
-        "China"
+        "EE. UU."
       ],
       "language": "inglés",
       "companies": [
-        "STXfilms",
-        "Robert Simonds Productions",
-        "Suzanne Todd Productions",
-        "Huayi Brothers Pictures",
-        "Universal Pictures"
+        "New Line Cinema",
+        "Guy Walks into a Bar Productions"
       ],
-      "poster_path": "/cnuqww5UXvvcqGh4NuEWt9g2qJa.jpg"
+      "poster_path": "/iJrvkckDP7MKfimogB6lNUfQRx.jpg"
     },
     "aliases": [
-      "A Bad Moms Christmas",
-      "El Gran Desmadre (Malas Madres 2)"
+      "Elf"
     ],
     "hints": [
       {
         "icon": "🎭",
         "label": "Género",
-        "value": "Comedia"
+        "value": "Comedia, Familia, Fantasía"
       },
       {
         "icon": "📅",
         "label": "Época y país",
-        "value": "década de 2010 · EE. UU."
+        "value": "década de 2000 · EE. UU."
       },
       {
         "icon": "🎬",
         "label": "Dirección",
-        "value": "Scott Moore y Jon Lucas"
+        "value": "Jon Favreau"
       },
       {
         "icon": "👥",
         "label": "Reparto",
-        "value": "Mila Kunis y Kristen Bell"
+        "value": "Will Ferrell y James Caan"
       },
       {
-        "icon": "💬",
-        "label": "Eslogan",
-        "value": "«Un Film de Scott Moore»"
+        "icon": "⏱️",
+        "label": "Duración",
+        "value": "97 min"
       },
       {
         "icon": "📝",
         "label": "Sinopsis",
-        "value": "Amy, Kiki y Carla, madres poco valoradas y sobrecargadas de tareas, se rebelan contra los desafíos y las expectativas que genera lo que es una especie de Super Bowl para madres: la navidad. Como si crear las perfectas vacaciones para sus familias no fuera suficiente, recibirán la visita de sus respectivas madres."
+        "value": "Una Nochebuena, en un orfanato, un bebé gatea dentro del saco de regalos de Santa Claus y acaba en el taller de éste en el Polo Norte. Aunque allí es adoptado y educado como un ▮▮▮o, al crecer, se hace tres veces más grande que los habitantes de la región. Parece claro que nunca encajará en el mundo de los ▮▮▮os; lo que necesita es encontrar a su verdadera familia. Con esta intención viaja a Nueva York, donde descubrirá que la vida no consiste sólo en patinar y comer dulces; así que vuelve a sentirse otra vez fuera lugar. Consigue, no obstante, encontrar a su padre, Walter, un editor de libros infantiles adicto al trabajo y al dinero que figura en la lista negra de Santa Claus. Buddy también encuentra a una nueva madre y descubre que su hermanastro de diez años no cree en los ▮▮▮os ni en Santa Claus ni en las Navidades. En realidad todo el mundo parece haber olvidado el verdadero significado de la Navidad."
       }
     ],
-    "hint_day": 4,
+    "hint_day": 1,
     "hint_times": [
-      "2026-12-19T14:57:41.433607+01:00",
-      "2026-12-20T15:13:04.529915+01:00",
-      "2026-12-21T18:44:34.391873+01:00",
-      "2026-12-22T16:41:52.438168+01:00"
+      "2026-12-23T16:38:34.749588+01:00"
     ],
     "toot_ids": [
-      "117813324166746137",
-      "117819046962248042",
-      "117825540900061450",
-      "117830720751523203",
-      "117832967841748379"
+      "117836370147902534"
     ],
-    "status": "finished",
-    "winners": [
-      {
-        "acct": "osunac",
-        "day": 4,
-        "points": 4,
-        "streak": 2,
-        "streak_bonus": 0,
-        "theme_bonus": 0
-      }
-    ],
-    "attempts": {
-      "osunac": {
-        "4": 1
-      }
-    }
+    "status": "active",
+    "winners": [],
+    "attempts": {}
   },
-  "last_daily": "2026-12-22",
+  "last_daily": "2026-12-23",
   "last_notification_id": 7624114,
   "used_tmdb_ids": [
     1339713,
@@ -128,7 +104,8 @@
     150540,
     72113,
     18785,
-    431530
+    431530,
+    10719
   ],
   "scores": {
     "weekly": {
