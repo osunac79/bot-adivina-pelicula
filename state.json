@@ -89,14 +89,28 @@
       "117813324166746137",
       "117819046962248042",
       "117825540900061450",
-      "117830720751523203"
+      "117830720751523203",
+      "117832967841748379"
     ],
-    "status": "active",
-    "winners": [],
-    "attempts": {}
+    "status": "finished",
+    "winners": [
+      {
+        "acct": "osunac",
+        "day": 4,
+        "points": 4,
+        "streak": 2,
+        "streak_bonus": 0,
+        "theme_bonus": 0
+      }
+    ],
+    "attempts": {
+      "osunac": {
+        "4": 1
+      }
+    }
   },
   "last_daily": "2026-12-22",
-  "last_notification_id": 7619946,
+  "last_notification_id": 7621303,
   "used_tmdb_ids": [
     1339713,
     1724,
@@ -117,26 +131,28 @@
     431530
   ],
   "scores": {
-    "weekly": {},
+    "weekly": {
+      "osunac": 4
+    },
     "monthly": {
       "2026-11": {
         "osunac": 59
       },
       "2026-12": {
-        "osunac": 17,
+        "osunac": 21,
         "claraalbor": 24
       }
     },
     "alltime": {
-      "osunac": 76,
+      "osunac": 80,
       "claraalbor": 24
     }
   },
   "streaks": {
     "osunac": {
-      "current": 1,
+      "current": 2,
       "best": 10,
-      "last_round": 16
+      "last_round": 17
     },
     "claraalbor": {
       "current": 3,
@@ -145,10 +161,17 @@
     }
   },
   "solved_counts": {
-    "osunac": 12,
+    "osunac": 13,
     "claraalbor": 4
   },
-  "week_rounds": [],
+  "week_rounds": [
+    {
+      "n": 17,
+      "title": "El Gran Desmadre (Malas Madres 2)",
+      "solved": true,
+      "day": 4
+    }
+  ],
   "history": [
     {
       "week_end": "2026-11-01",
