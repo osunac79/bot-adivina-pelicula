@@ -79,18 +79,28 @@
       "2026-12-23T16:38:34.749588+01:00"
     ],
     "toot_ids": [
-      "117836370147902534"
+      "117836370147902534",
+      "117841888598383291"
     ],
-    "status": "active",
-    "winners": [],
+    "status": "finished",
+    "winners": [
+      {
+        "acct": "osunac",
+        "day": 1,
+        "points": 8,
+        "streak": 3,
+        "streak_bonus": 1,
+        "theme_bonus": 0
+      }
+    ],
     "attempts": {
       "osunac": {
-        "1": 1
+        "1": 2
       }
     }
   },
   "last_daily": "2026-12-23",
-  "last_notification_id": 7624839,
+  "last_notification_id": 7628415,
   "used_tmdb_ids": [
     1339713,
     1724,
@@ -113,27 +123,27 @@
   ],
   "scores": {
     "weekly": {
-      "osunac": 4
+      "osunac": 12
     },
     "monthly": {
       "2026-11": {
         "osunac": 59
       },
       "2026-12": {
-        "osunac": 21,
+        "osunac": 29,
         "claraalbor": 24
       }
     },
     "alltime": {
-      "osunac": 80,
+      "osunac": 88,
       "claraalbor": 24
     }
   },
   "streaks": {
     "osunac": {
-      "current": 2,
+      "current": 3,
       "best": 10,
-      "last_round": 17
+      "last_round": 18
     },
     "claraalbor": {
       "current": 3,
@@ -142,7 +152,7 @@
     }
   },
   "solved_counts": {
-    "osunac": 13,
+    "osunac": 14,
     "claraalbor": 4
   },
   "week_rounds": [
@@ -151,6 +161,12 @@
       "title": "El Gran Desmadre (Malas Madres 2)",
       "solved": true,
       "day": 4
+    },
+    {
+      "n": 18,
+      "title": "Elf",
+      "solved": true,
+      "day": 1
     }
   ],
   "history": [
