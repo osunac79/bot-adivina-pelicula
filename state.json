@@ -1,105 +1,91 @@
 {
-  "round_counter": 18,
+  "round_counter": 19,
   "round": {
-    "n": 18,
+    "n": 19,
     "theme": "navidad",
     "movie": {
-      "tmdb_id": 10719,
-      "title": "Elf",
-      "original_title": "Elf",
-      "title_en": "Elf",
-      "year": 2003,
-      "overview": "Una Nochebuena, en un orfanato, un bebé gatea dentro del saco de regalos de Santa Claus y acaba en el taller de éste en el Polo Norte. Aunque allí es adoptado y educado como un elfo, al crecer, se hace tres veces más grande que los habitantes de la región. Parece claro que nunca encajará en el mundo de los elfos; lo que necesita es encontrar a su verdadera familia. Con esta intención viaja a Nueva York, donde descubrirá que la vida no consiste sólo en patinar y comer dulces; así que vuelve a sentirse otra vez fuera lugar. Consigue, no obstante, encontrar a su padre, Walter, un editor de libros infantiles adicto al trabajo y al dinero que figura en la lista negra de Santa Claus. Buddy también encuentra a una nueva madre y descubre que su hermanastro de diez años no cree en los elfos ni en Santa Claus ni en las Navidades. En realidad todo el mundo parece haber olvidado el verdadero significado de la Navidad.",
-      "tagline": "Estas vacaciones, descubre tu Elfo interior.",
-      "runtime": 97,
-      "vote_average": 6.691,
+      "tmdb_id": 850,
+      "title": "Historias de Navidad",
+      "original_title": "A Christmas Story",
+      "title_en": "A Christmas Story",
+      "year": 1983,
+      "overview": "En los años cuarenta, un niño quiere como regalo de navidad un rifle de aire comprimido. Claro está, los padres piensan que no es una buena idea. Comedia familiar extraordinariamente popular en Estados Unidos que se basa en las historias del humorista Jean Shepherd. Calificada como divertida y conmovedora a partes iguales, una tierna historia con mensaje que encandila tanto a los adultos como a los más jóvenes.",
+      "tagline": "Paz, Armonía, Consuelo y Alegría ... Quizás el próximo año",
+      "runtime": 94,
+      "vote_average": 7.2,
       "genres": [
         "Comedia",
-        "Familia",
-        "Fantasía"
+        "Familia"
       ],
       "directors": [
-        "Jon Favreau"
+        "Bob Clark"
       ],
       "cast": [
-        "Will Ferrell",
-        "James Caan",
-        "Bob Newhart",
-        "Ed Asner",
-        "Mary Steenburgen",
-        "Zooey Deschanel"
+        "Melinda Dillon",
+        "Darren McGavin",
+        "Peter Billingsley",
+        "Jean Shepherd",
+        "Ian Petrella",
+        "Scott Schwartz"
       ],
       "countries": [
-        "EE. UU."
+        "EE. UU.",
+        "Canadá"
       ],
       "language": "inglés",
       "companies": [
-        "New Line Cinema",
-        "Guy Walks into a Bar Productions"
+        "Metro-Goldwyn-Mayer"
       ],
-      "poster_path": "/iJrvkckDP7MKfimogB6lNUfQRx.jpg"
+      "poster_path": "/6zQwRUJcDvLiLIrUjdTtt1WZUkJ.jpg"
     },
     "aliases": [
-      "Elf"
+      "A Christmas Story",
+      "Historias de Navidad"
     ],
     "hints": [
       {
         "icon": "🎭",
         "label": "Género",
-        "value": "Comedia, Familia, Fantasía"
+        "value": "Comedia, Familia"
       },
       {
         "icon": "📅",
         "label": "Época y país",
-        "value": "década de 2000 · EE. UU."
+        "value": "años 80 · EE. UU."
       },
       {
         "icon": "🎬",
         "label": "Dirección",
-        "value": "Jon Favreau"
+        "value": "Bob Clark"
       },
       {
         "icon": "👥",
         "label": "Reparto",
-        "value": "Will Ferrell y James Caan"
+        "value": "Melinda Dillon y Darren McGavin"
       },
       {
-        "icon": "⏱️",
-        "label": "Duración",
-        "value": "97 min"
+        "icon": "💬",
+        "label": "Eslogan",
+        "value": "«Paz, Armonía, Consuelo y Alegría ... Quizás el próximo año»"
       },
       {
         "icon": "📝",
         "label": "Sinopsis",
-        "value": "Una Nochebuena, en un orfanato, un bebé gatea dentro del saco de regalos de Santa Claus y acaba en el taller de éste en el Polo Norte. Aunque allí es adoptado y educado como un ▮▮▮o, al crecer, se hace tres veces más grande que los habitantes de la región. Parece claro que nunca encajará en el mundo de los ▮▮▮os; lo que necesita es encontrar a su verdadera familia. Con esta intención viaja a Nueva York, donde descubrirá que la vida no consiste sólo en patinar y comer dulces; así que vuelve a sentirse otra vez fuera lugar. Consigue, no obstante, encontrar a su padre, Walter, un editor de libros infantiles adicto al trabajo y al dinero que figura en la lista negra de Santa Claus. Buddy también encuentra a una nueva madre y descubre que su hermanastro de diez años no cree en los ▮▮▮os ni en Santa Claus ni en las Navidades. En realidad todo el mundo parece haber olvidado el verdadero significado de la Navidad."
+        "value": "En los años cuarenta, un niño quiere como regalo de navidad un rifle de aire comprimido. Claro está, los padres piensan que no es una buena idea. Comedia familiar extraordinariamente popular en Estados Unidos que se basa en las historias del humorista Jean Shepherd. Calificada como divertida y conmovedora a partes iguales, una tierna historia con mensaje que encandila tanto a los adultos como a los más jóvenes."
       }
     ],
     "hint_day": 1,
     "hint_times": [
-      "2026-12-23T16:38:34.749588+01:00"
+      "2026-12-24T16:34:09.782336+01:00"
     ],
     "toot_ids": [
-      "117836370147902534",
-      "117841888598383291"
+      "117842015052917419"
     ],
-    "status": "finished",
-    "winners": [
-      {
-        "acct": "osunac",
-        "day": 1,
-        "points": 8,
-        "streak": 3,
-        "streak_bonus": 1,
-        "theme_bonus": 0
-      }
-    ],
-    "attempts": {
-      "osunac": {
-        "1": 2
-      }
-    }
+    "status": "active",
+    "winners": [],
+    "attempts": {}
   },
-  "last_daily": "2026-12-23",
+  "last_daily": "2026-12-24",
   "last_notification_id": 7628415,
   "used_tmdb_ids": [
     1339713,
@@ -119,7 +105,8 @@
     72113,
     18785,
     431530,
-    10719
+    10719,
+    850
   ],
   "scores": {
     "weekly": {
