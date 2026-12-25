@@ -74,18 +74,20 @@
         "value": "En los años cuarenta, un niño quiere como regalo de navidad un rifle de aire comprimido. Claro está, los padres piensan que no es una buena idea. Comedia familiar extraordinariamente popular en Estados Unidos que se basa en las historias del humorista Jean Shepherd. Calificada como divertida y conmovedora a partes iguales, una tierna historia con mensaje que encandila tanto a los adultos como a los más jóvenes."
       }
     ],
-    "hint_day": 1,
+    "hint_day": 2,
     "hint_times": [
-      "2026-12-24T16:34:09.782336+01:00"
+      "2026-12-24T16:34:09.782336+01:00",
+      "2026-12-25T16:35:36.591311+01:00"
     ],
     "toot_ids": [
-      "117842015052917419"
+      "117842015052917419",
+      "117847683041934112"
     ],
     "status": "active",
     "winners": [],
     "attempts": {}
   },
-  "last_daily": "2026-12-24",
+  "last_daily": "2026-12-25",
   "last_notification_id": 7629510,
   "used_tmdb_ids": [
     1339713,
