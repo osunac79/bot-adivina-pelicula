@@ -81,14 +81,28 @@
     ],
     "toot_ids": [
       "117842015052917419",
-      "117847683041934112"
+      "117847683041934112",
+      "117848909505610085"
     ],
-    "status": "active",
-    "winners": [],
-    "attempts": {}
+    "status": "finished",
+    "winners": [
+      {
+        "acct": "osunac",
+        "day": 2,
+        "points": 7,
+        "streak": 4,
+        "streak_bonus": 1,
+        "theme_bonus": 0
+      }
+    ],
+    "attempts": {
+      "osunac": {
+        "2": 1
+      }
+    }
   },
   "last_daily": "2026-12-25",
-  "last_notification_id": 7629510,
+  "last_notification_id": 7633430,
   "used_tmdb_ids": [
     1339713,
     1724,
@@ -112,27 +126,27 @@
   ],
   "scores": {
     "weekly": {
-      "osunac": 12
+      "osunac": 19
     },
     "monthly": {
       "2026-11": {
         "osunac": 59
       },
       "2026-12": {
-        "osunac": 29,
+        "osunac": 36,
         "claraalbor": 24
       }
     },
     "alltime": {
-      "osunac": 88,
+      "osunac": 95,
       "claraalbor": 24
     }
   },
   "streaks": {
     "osunac": {
-      "current": 3,
+      "current": 4,
       "best": 10,
-      "last_round": 18
+      "last_round": 19
     },
     "claraalbor": {
       "current": 3,
@@ -141,7 +155,7 @@
     }
   },
   "solved_counts": {
-    "osunac": 14,
+    "osunac": 15,
     "claraalbor": 4
   },
   "week_rounds": [
@@ -156,6 +170,12 @@
       "title": "Elf",
       "solved": true,
       "day": 1
+    },
+    {
+      "n": 19,
+      "title": "Historias de Navidad",
+      "solved": true,
+      "day": 2
     }
   ],
   "history": [
