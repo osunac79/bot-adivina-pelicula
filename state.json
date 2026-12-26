@@ -1,46 +1,46 @@
 {
-  "round_counter": 19,
+  "round_counter": 20,
   "round": {
-    "n": 19,
+    "n": 20,
     "theme": "navidad",
     "movie": {
-      "tmdb_id": 850,
-      "title": "Historias de Navidad",
-      "original_title": "A Christmas Story",
-      "title_en": "A Christmas Story",
-      "year": 1983,
-      "overview": "En los años cuarenta, un niño quiere como regalo de navidad un rifle de aire comprimido. Claro está, los padres piensan que no es una buena idea. Comedia familiar extraordinariamente popular en Estados Unidos que se basa en las historias del humorista Jean Shepherd. Calificada como divertida y conmovedora a partes iguales, una tierna historia con mensaje que encandila tanto a los adultos como a los más jóvenes.",
-      "tagline": "Paz, Armonía, Consuelo y Alegría ... Quizás el próximo año",
-      "runtime": 94,
-      "vote_average": 7.2,
+      "tmdb_id": 13673,
+      "title": "Una Navidad de locos",
+      "original_title": "Christmas with the Kranks",
+      "title_en": "Christmas with the Kranks",
+      "year": 2004,
+      "overview": "Luther Krank y su mujer deciden no celebrar la Navidad. Nada de arbolitos. ¿Lograrán manejar las reacciones que su decisión provoca en familiares y vecinos?",
+      "tagline": "¡Su Navidad pondrá la ciudad patas arriba!",
+      "runtime": 99,
+      "vote_average": 6.185,
       "genres": [
         "Comedia",
         "Familia"
       ],
       "directors": [
-        "Bob Clark"
+        "Joe Roth"
       ],
       "cast": [
-        "Melinda Dillon",
-        "Darren McGavin",
-        "Peter Billingsley",
-        "Jean Shepherd",
-        "Ian Petrella",
-        "Scott Schwartz"
+        "Tim Allen",
+        "Jamie Lee Curtis",
+        "Dan Aykroyd",
+        "M. Emmet Walsh",
+        "Elizabeth Franz",
+        "Erik Per Sullivan"
       ],
       "countries": [
-        "EE. UU.",
-        "Canadá"
+        "EE. UU."
       ],
       "language": "inglés",
       "companies": [
-        "Metro-Goldwyn-Mayer"
+        "Revolution Studios",
+        "1492 Pictures"
       ],
-      "poster_path": "/6zQwRUJcDvLiLIrUjdTtt1WZUkJ.jpg"
+      "poster_path": "/xwcvnwlVWuGefRCH7EMmciMfAjW.jpg"
     },
     "aliases": [
-      "A Christmas Story",
-      "Historias de Navidad"
+      "Christmas with the Kranks",
+      "Una Navidad de locos"
     ],
     "hints": [
       {
@@ -51,57 +51,41 @@
       {
         "icon": "📅",
         "label": "Época y país",
-        "value": "años 80 · EE. UU."
+        "value": "década de 2000 · EE. UU."
       },
       {
         "icon": "🎬",
         "label": "Dirección",
-        "value": "Bob Clark"
+        "value": "Joe Roth"
       },
       {
         "icon": "👥",
         "label": "Reparto",
-        "value": "Melinda Dillon y Darren McGavin"
+        "value": "Tim Allen y Jamie Lee Curtis"
       },
       {
         "icon": "💬",
         "label": "Eslogan",
-        "value": "«Paz, Armonía, Consuelo y Alegría ... Quizás el próximo año»"
+        "value": "«¡Su Navidad pondrá la ciudad patas arriba!»"
       },
       {
         "icon": "📝",
         "label": "Sinopsis",
-        "value": "En los años cuarenta, un niño quiere como regalo de navidad un rifle de aire comprimido. Claro está, los padres piensan que no es una buena idea. Comedia familiar extraordinariamente popular en Estados Unidos que se basa en las historias del humorista Jean Shepherd. Calificada como divertida y conmovedora a partes iguales, una tierna historia con mensaje que encandila tanto a los adultos como a los más jóvenes."
+        "value": "Luther Krank y su mujer deciden no celebrar la Navidad. Nada de arbolitos. ¿Lograrán manejar las reacciones que su decisión provoca en familiares y vecinos?"
       }
     ],
-    "hint_day": 2,
+    "hint_day": 1,
     "hint_times": [
-      "2026-12-24T16:34:09.782336+01:00",
-      "2026-12-25T16:35:36.591311+01:00"
+      "2026-12-26T15:47:40.282379+01:00"
     ],
     "toot_ids": [
-      "117842015052917419",
-      "117847683041934112",
-      "117848909505610085"
+      "117853156880333550"
     ],
-    "status": "finished",
-    "winners": [
-      {
-        "acct": "osunac",
-        "day": 2,
-        "points": 7,
-        "streak": 4,
-        "streak_bonus": 1,
-        "theme_bonus": 0
-      }
-    ],
-    "attempts": {
-      "osunac": {
-        "2": 1
-      }
-    }
+    "status": "active",
+    "winners": [],
+    "attempts": {}
   },
-  "last_daily": "2026-12-25",
+  "last_daily": "2026-12-26",
   "last_notification_id": 7637590,
   "used_tmdb_ids": [
     1339713,
@@ -122,7 +106,8 @@
     18785,
     431530,
     10719,
-    850
+    850,
+    13673
   ],
   "scores": {
     "weekly": {
