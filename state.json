@@ -81,14 +81,28 @@
     ],
     "toot_ids": [
       "117853156880333550",
-      "117858920396504752"
+      "117858920396504752",
+      "117859224295119780"
     ],
-    "status": "active",
-    "winners": [],
-    "attempts": {}
+    "status": "finished",
+    "winners": [
+      {
+        "acct": "claraalbor",
+        "day": 1,
+        "points": 7,
+        "streak": 1,
+        "streak_bonus": 0,
+        "theme_bonus": 0
+      }
+    ],
+    "attempts": {
+      "claraalbor": {
+        "1": 1
+      }
+    }
   },
   "last_daily": "2026-12-27",
-  "last_notification_id": 7642700,
+  "last_notification_id": 7648285,
   "used_tmdb_ids": [
     1339713,
     1724,
@@ -113,7 +127,8 @@
   ],
   "scores": {
     "weekly": {
-      "osunac": 19
+      "osunac": 19,
+      "claraalbor": 7
     },
     "monthly": {
       "2026-11": {
@@ -121,12 +136,12 @@
       },
       "2026-12": {
         "osunac": 36,
-        "claraalbor": 24
+        "claraalbor": 31
       }
     },
     "alltime": {
       "osunac": 95,
-      "claraalbor": 24
+      "claraalbor": 31
     }
   },
   "streaks": {
@@ -136,14 +151,14 @@
       "last_round": 19
     },
     "claraalbor": {
-      "current": 3,
+      "current": 1,
       "best": 3,
-      "last_round": 15
+      "last_round": 20
     }
   },
   "solved_counts": {
     "osunac": 15,
-    "claraalbor": 4
+    "claraalbor": 5
   },
   "week_rounds": [
     {
@@ -163,6 +178,12 @@
       "title": "Historias de Navidad",
       "solved": true,
       "day": 2
+    },
+    {
+      "n": 20,
+      "title": "Una Navidad de locos",
+      "solved": true,
+      "day": 1
     }
   ],
   "history": [
