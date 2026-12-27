@@ -126,10 +126,7 @@
     13673
   ],
   "scores": {
-    "weekly": {
-      "osunac": 19,
-      "claraalbor": 7
-    },
+    "weekly": {},
     "monthly": {
       "2026-11": {
         "osunac": 59
@@ -160,32 +157,7 @@
     "osunac": 15,
     "claraalbor": 5
   },
-  "week_rounds": [
-    {
-      "n": 17,
-      "title": "El Gran Desmadre (Malas Madres 2)",
-      "solved": true,
-      "day": 4
-    },
-    {
-      "n": 18,
-      "title": "Elf",
-      "solved": true,
-      "day": 1
-    },
-    {
-      "n": 19,
-      "title": "Historias de Navidad",
-      "solved": true,
-      "day": 2
-    },
-    {
-      "n": 20,
-      "title": "Una Navidad de locos",
-      "solved": true,
-      "day": 1
-    }
-  ],
+  "week_rounds": [],
   "history": [
     {
       "week_end": "2026-11-01",
@@ -269,6 +241,20 @@
         ]
       ],
       "rounds": 2
+    },
+    {
+      "week_end": "2026-12-27",
+      "top": [
+        [
+          "osunac",
+          19
+        ],
+        [
+          "claraalbor",
+          7
+        ]
+      ],
+      "rounds": 4
     }
   ],
   "monthly_posted": null
