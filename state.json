@@ -74,18 +74,20 @@
         "value": "Luther Krank y su mujer deciden no celebrar la Navidad. Nada de arbolitos. ¿Lograrán manejar las reacciones que su decisión provoca en familiares y vecinos?"
       }
     ],
-    "hint_day": 1,
+    "hint_day": 2,
     "hint_times": [
-      "2026-12-26T15:47:40.282379+01:00"
+      "2026-12-26T15:47:40.282379+01:00",
+      "2026-12-27T16:13:24.951580+01:00"
     ],
     "toot_ids": [
-      "117853156880333550"
+      "117853156880333550",
+      "117858920396504752"
     ],
     "status": "active",
     "winners": [],
     "attempts": {}
   },
-  "last_daily": "2026-12-26",
+  "last_daily": "2026-12-27",
   "last_notification_id": 7642700,
   "used_tmdb_ids": [
     1339713,
