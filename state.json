@@ -1,52 +1,52 @@
 {
-  "round_counter": 20,
+  "round_counter": 21,
   "round": {
-    "n": 20,
+    "n": 21,
     "theme": "navidad",
     "movie": {
-      "tmdb_id": 13673,
-      "title": "Una Navidad de locos",
-      "original_title": "Christmas with the Kranks",
-      "title_en": "Christmas with the Kranks",
-      "year": 2004,
-      "overview": "Luther Krank y su mujer deciden no celebrar la Navidad. Nada de arbolitos. ¿Lograrán manejar las reacciones que su decisión provoca en familiares y vecinos?",
-      "tagline": "¡Su Navidad pondrá la ciudad patas arriba!",
-      "runtime": 99,
-      "vote_average": 6.185,
+      "tmdb_id": 9778,
+      "title": "Serendipity",
+      "original_title": "Serendipity",
+      "title_en": "Serendipity",
+      "year": 2001,
+      "overview": "Jonathan Tragar y Sara Thomas se conocen casualmente una navidad de compras por Nueva York. A pesar de que tienen pareja, ambos mantienen un romántico encuentro. Jonathan desea continuar con la relación, pero Sara no se atreve. Acuerdan darse los teléfonos en un billete -con el que pagan una compra- y un libro -que ella vende en una tienda de segunda mano-, y dejar pasar el tiempo para ver qué sucede. Diez años después...",
+      "tagline": "El destino... con sentido del humor.",
+      "runtime": 90,
+      "vote_average": 7.0,
       "genres": [
         "Comedia",
-        "Familia"
+        "Romance"
       ],
       "directors": [
-        "Joe Roth"
+        "Peter Chelsom"
       ],
       "cast": [
-        "Tim Allen",
-        "Jamie Lee Curtis",
-        "Dan Aykroyd",
-        "M. Emmet Walsh",
-        "Elizabeth Franz",
-        "Erik Per Sullivan"
+        "John Cusack",
+        "Kate Beckinsale",
+        "Molly Shannon",
+        "Jeremy Piven",
+        "JOHN CORBETT",
+        "Bridget Moynahan"
       ],
       "countries": [
         "EE. UU."
       ],
       "language": "inglés",
       "companies": [
-        "Revolution Studios",
-        "1492 Pictures"
+        "Tapestry Films",
+        "Miramax",
+        "Simon Fields Productions"
       ],
-      "poster_path": "/xwcvnwlVWuGefRCH7EMmciMfAjW.jpg"
+      "poster_path": "/euonVqFSUIXlrCKe3mWvB5hvYkh.jpg"
     },
     "aliases": [
-      "Christmas with the Kranks",
-      "Una Navidad de locos"
+      "Serendipity"
     ],
     "hints": [
       {
         "icon": "🎭",
         "label": "Género",
-        "value": "Comedia, Familia"
+        "value": "Comedia, Romance"
       },
       {
         "icon": "📅",
@@ -56,52 +56,36 @@
       {
         "icon": "🎬",
         "label": "Dirección",
-        "value": "Joe Roth"
+        "value": "Peter Chelsom"
       },
       {
         "icon": "👥",
         "label": "Reparto",
-        "value": "Tim Allen y Jamie Lee Curtis"
+        "value": "John Cusack y Kate Beckinsale"
       },
       {
         "icon": "💬",
         "label": "Eslogan",
-        "value": "«¡Su Navidad pondrá la ciudad patas arriba!»"
+        "value": "«El destino... con sentido del humor.»"
       },
       {
         "icon": "📝",
         "label": "Sinopsis",
-        "value": "Luther Krank y su mujer deciden no celebrar la Navidad. Nada de arbolitos. ¿Lograrán manejar las reacciones que su decisión provoca en familiares y vecinos?"
+        "value": "Jonathan Tragar y Sara Thomas se conocen casualmente una navidad de compras por Nueva York. A pesar de que tienen pareja, ambos mantienen un romántico encuentro. Jonathan desea continuar con la relación, pero Sara no se atreve. Acuerdan darse los teléfonos en un billete -con el que pagan una compra- y un libro -que ella vende en una tienda de segunda mano-, y dejar pasar el tiempo para ver qué sucede. Diez años después..."
       }
     ],
-    "hint_day": 2,
+    "hint_day": 1,
     "hint_times": [
-      "2026-12-26T15:47:40.282379+01:00",
-      "2026-12-27T16:13:24.951580+01:00"
+      "2026-12-28T19:49:06.274901+01:00"
     ],
     "toot_ids": [
-      "117853156880333550",
-      "117858920396504752",
-      "117859224295119780"
+      "117865430854277392"
     ],
-    "status": "finished",
-    "winners": [
-      {
-        "acct": "claraalbor",
-        "day": 1,
-        "points": 7,
-        "streak": 1,
-        "streak_bonus": 0,
-        "theme_bonus": 0
-      }
-    ],
-    "attempts": {
-      "claraalbor": {
-        "1": 1
-      }
-    }
+    "status": "active",
+    "winners": [],
+    "attempts": {}
   },
-  "last_daily": "2026-12-27",
+  "last_daily": "2026-12-28",
   "last_notification_id": 7650645,
   "used_tmdb_ids": [
     1339713,
@@ -123,7 +107,8 @@
     431530,
     10719,
     850,
-    13673
+    13673,
+    9778
   ],
   "scores": {
     "weekly": {},
