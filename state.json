@@ -74,18 +74,20 @@
         "value": "Jonathan Tragar y Sara Thomas se conocen casualmente una navidad de compras por Nueva York. A pesar de que tienen pareja, ambos mantienen un romántico encuentro. Jonathan desea continuar con la relación, pero Sara no se atreve. Acuerdan darse los teléfonos en un billete -con el que pagan una compra- y un libro -que ella vende en una tienda de segunda mano-, y dejar pasar el tiempo para ver qué sucede. Diez años después..."
       }
     ],
-    "hint_day": 1,
+    "hint_day": 2,
     "hint_times": [
-      "2026-12-28T19:49:06.274901+01:00"
+      "2026-12-28T19:49:06.274901+01:00",
+      "2026-12-29T17:21:02.323445+01:00"
     ],
     "toot_ids": [
-      "117865430854277392"
+      "117865430854277392",
+      "117870510912075265"
     ],
     "status": "active",
     "winners": [],
     "attempts": {}
   },
-  "last_daily": "2026-12-28",
+  "last_daily": "2026-12-29",
   "last_notification_id": 7654651,
   "used_tmdb_ids": [
     1339713,
