@@ -83,14 +83,28 @@
     "toot_ids": [
       "117865430854277392",
       "117870510912075265",
-      "117876072920415379"
+      "117876072920415379",
+      "117876740092964145"
     ],
-    "status": "active",
-    "winners": [],
-    "attempts": {}
+    "status": "finished",
+    "winners": [
+      {
+        "acct": "osunac",
+        "day": 3,
+        "points": 5,
+        "streak": 1,
+        "streak_bonus": 0,
+        "theme_bonus": 0
+      }
+    ],
+    "attempts": {
+      "osunac": {
+        "3": 1
+      }
+    }
   },
   "last_daily": "2026-12-30",
-  "last_notification_id": 7654651,
+  "last_notification_id": 7662911,
   "used_tmdb_ids": [
     1339713,
     1724,
@@ -115,26 +129,28 @@
     9778
   ],
   "scores": {
-    "weekly": {},
+    "weekly": {
+      "osunac": 5
+    },
     "monthly": {
       "2026-11": {
         "osunac": 59
       },
       "2026-12": {
-        "osunac": 36,
+        "osunac": 41,
         "claraalbor": 31
       }
     },
     "alltime": {
-      "osunac": 95,
+      "osunac": 100,
       "claraalbor": 31
     }
   },
   "streaks": {
     "osunac": {
-      "current": 4,
+      "current": 1,
       "best": 10,
-      "last_round": 19
+      "last_round": 21
     },
     "claraalbor": {
       "current": 1,
@@ -143,10 +159,17 @@
     }
   },
   "solved_counts": {
-    "osunac": 15,
+    "osunac": 16,
     "claraalbor": 5
   },
-  "week_rounds": [],
+  "week_rounds": [
+    {
+      "n": 21,
+      "title": "Serendipity",
+      "solved": true,
+      "day": 3
+    }
+  ],
   "history": [
     {
       "week_end": "2026-11-01",
