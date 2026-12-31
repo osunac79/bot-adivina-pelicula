@@ -1,52 +1,57 @@
 {
-  "round_counter": 21,
+  "round_counter": 22,
   "round": {
-    "n": 21,
+    "n": 22,
     "theme": "navidad",
     "movie": {
-      "tmdb_id": 9778,
-      "title": "Serendipity",
-      "original_title": "Serendipity",
-      "title_en": "Serendipity",
-      "year": 2001,
-      "overview": "Jonathan Tragar y Sara Thomas se conocen casualmente una navidad de compras por Nueva York. A pesar de que tienen pareja, ambos mantienen un romántico encuentro. Jonathan desea continuar con la relación, pero Sara no se atreve. Acuerdan darse los teléfonos en un billete -con el que pagan una compra- y un libro -que ella vende en una tienda de segunda mano-, y dejar pasar el tiempo para ver qué sucede. Diez años después...",
-      "tagline": "El destino... con sentido del humor.",
-      "runtime": 90,
-      "vote_average": 7.0,
+      "tmdb_id": 5255,
+      "title": "Polar Express",
+      "original_title": "The Polar Express",
+      "title_en": "The Polar Express",
+      "year": 2004,
+      "overview": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
+      "tagline": "Estas Navidades... creerás",
+      "runtime": 100,
+      "vote_average": 6.734,
       "genres": [
-        "Comedia",
-        "Romance"
+        "Aventura",
+        "Animación",
+        "Familia",
+        "Fantasía"
       ],
       "directors": [
-        "Peter Chelsom"
+        "Robert Zemeckis"
       ],
       "cast": [
-        "John Cusack",
-        "Kate Beckinsale",
-        "Molly Shannon",
-        "Jeremy Piven",
-        "JOHN CORBETT",
-        "Bridget Moynahan"
+        "Tom Hanks",
+        "Leslie Zemeckis",
+        "Eddie Deezen",
+        "Nona Gaye",
+        "Peter Scolari",
+        "Michael Jeter"
       ],
       "countries": [
         "EE. UU."
       ],
       "language": "inglés",
       "companies": [
-        "Tapestry Films",
-        "Miramax",
-        "Simon Fields Productions"
+        "Golden Mean",
+        "Playtone",
+        "ImageMovers",
+        "Castle Rock Entertainment",
+        "Shangri-La Entertainment"
       ],
-      "poster_path": "/euonVqFSUIXlrCKe3mWvB5hvYkh.jpg"
+      "poster_path": "/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg"
     },
     "aliases": [
-      "Serendipity"
+      "Polar Express",
+      "The Polar Express"
     ],
     "hints": [
       {
         "icon": "🎭",
         "label": "Género",
-        "value": "Comedia, Romance"
+        "value": "Aventura, Animación, Familia"
       },
       {
         "icon": "📅",
@@ -56,54 +61,36 @@
       {
         "icon": "🎬",
         "label": "Dirección",
-        "value": "Peter Chelsom"
+        "value": "Robert Zemeckis"
       },
       {
         "icon": "👥",
         "label": "Reparto",
-        "value": "John Cusack y Kate Beckinsale"
+        "value": "Tom Hanks y Leslie Zemeckis"
       },
       {
         "icon": "💬",
         "label": "Eslogan",
-        "value": "«El destino... con sentido del humor.»"
+        "value": "«Estas Navidades... creerás»"
       },
       {
         "icon": "📝",
         "label": "Sinopsis",
-        "value": "Jonathan Tragar y Sara Thomas se conocen casualmente una navidad de compras por Nueva York. A pesar de que tienen pareja, ambos mantienen un romántico encuentro. Jonathan desea continuar con la relación, pero Sara no se atreve. Acuerdan darse los teléfonos en un billete -con el que pagan una compra- y un libro -que ella vende en una tienda de segunda mano-, y dejar pasar el tiempo para ver qué sucede. Diez años después..."
+        "value": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen."
       }
     ],
-    "hint_day": 3,
+    "hint_day": 1,
     "hint_times": [
-      "2026-12-28T19:49:06.274901+01:00",
-      "2026-12-29T17:21:02.323445+01:00",
-      "2026-12-30T16:55:31.637456+01:00"
+      "2026-12-31T17:10:34.376860+01:00"
     ],
     "toot_ids": [
-      "117865430854277392",
-      "117870510912075265",
-      "117876072920415379",
-      "117876740092964145"
+      "117881794395179850"
     ],
-    "status": "finished",
-    "winners": [
-      {
-        "acct": "osunac",
-        "day": 3,
-        "points": 5,
-        "streak": 1,
-        "streak_bonus": 0,
-        "theme_bonus": 0
-      }
-    ],
-    "attempts": {
-      "osunac": {
-        "3": 1
-      }
-    }
+    "status": "active",
+    "winners": [],
+    "attempts": {}
   },
-  "last_daily": "2026-12-30",
+  "last_daily": "2026-12-31",
   "last_notification_id": 7663628,
   "used_tmdb_ids": [
     1339713,
@@ -126,7 +113,8 @@
     10719,
     850,
     13673,
-    9778
+    9778,
+    5255
   ],
   "scores": {
     "weekly": {
