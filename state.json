@@ -79,18 +79,20 @@
         "value": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen."
       }
     ],
-    "hint_day": 1,
+    "hint_day": 2,
     "hint_times": [
-      "2026-12-31T17:10:34.376860+01:00"
+      "2026-12-31T17:10:34.376860+01:00",
+      "2027-01-01T17:29:55.546593+01:00"
     ],
     "toot_ids": [
-      "117881794395179850"
+      "117881794395179850",
+      "117887532812001212"
     ],
     "status": "active",
     "winners": [],
     "attempts": {}
   },
-  "last_daily": "2026-12-31",
+  "last_daily": "2027-01-01",
   "last_notification_id": 7672022,
   "used_tmdb_ids": [
     1339713,
@@ -257,5 +259,5 @@
       "rounds": 4
     }
   ],
-  "monthly_posted": null
+  "monthly_posted": "2026-12"
 }
